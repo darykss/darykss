@@ -1,93 +1,93 @@
 {
- "generatedAt": "2026-12-01T20:59:52.266990+00:00",
+ "generatedAt": "2026-12-03T02:12:08.795403+00:00",
  "sections": [
   {
    "id": "une",
    "title": "À la une",
    "items": [
     {
-     "title": "Le Sénégal appelle la France à \"ouvrir l'intégralité des archives\" sur le massacre de tirailleurs à Thiaroye en 1944",
-     "desc": "Des zones d'ombre subsistent encore sur les circonstances du massacre, le nombre de tirailleurs tués, leur identité, le lieu de leur inhumation.",
-     "link": "https://www.franceinfo.fr/monde/afrique/senegal/le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives-sur-le-massacre-de-tirailleurs-a-thiaroye-en-1944_8310045.html#xtor=RSS-3-[lestitres]",
+     "title": "L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
+     "desc": "Ce test, appelé diagnostic préimplantatoire des aneuploïdies (DPI-A), consiste à vérifier qu'un embryon n'a pas un nombre anormal de chromosomes avant de l'implanter dans l'utérus.",
+     "link": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-01T20:35:21+00:00"
+     "date": "2026-12-02T23:52:00+00:00"
     },
     {
-     "title": "Réélu chef des démocrates au Sénat américain, Chuck Schumer se dit investi d'une \"lourde responsabilité\" face à Donald Trump",
-     "desc": "L'élu new-yorkais était le grand favori du scrutin à huis clos, qui l'opposait au sénateur du Maryland Chris Van Hollen.",
-     "link": "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/chuck-schumer-reelu-chef-des-democrates-au-senat-americain-se-dit-investi-d-une-lourde-responsabilite-face-a-donald-trump_8309997.html#xtor=RSS-3-[lestitres]",
+     "title": "EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes ; la France dénonce le « choix de l’escalade » de Moscou",
+     "desc": "« La France condamne avec la plus grande fermeté les frappes russes cyniques et inacceptables qui se sont encore abattues sur Kiev cette semaine », a déclaré le Quai d’Orsay, mercredi soir, en réaction à l’offensive…",
+     "link": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-au-moins-24-personnes-tuees-dans-tout-le-pays-dans-des-attaques-russes-la-france-denonce-le-choix-de-l-escalade-de-moscou_6816226_3210.html",
+     "source": "Le Monde",
+     "date": "2026-12-02T23:33:41+00:00"
+    },
+    {
+     "title": "Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs",
+     "desc": "Cet appel intervient au lendemain d'une nouvelle journée de mobilisation et tandis que des appels à manifester circulent pour le 19 décembre.",
+     "link": "https://www.franceinfo.fr/economie/greve/greve/les-organisations-patronales-demandent-une-treve-des-manifestations-jusqu-a-la-fin-des-fetes-de-fin-d-annee-pour-laisser-travailler-les-artisans-commercants-et-restaurateurs_8311767.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-01T19:56:32+00:00"
+     "date": "2026-12-02T21:54:23+00:00"
     },
     {
-     "title": "Manifestations du 1ᵉʳ décembre : entre épuisement et espoir de rebond, des cortèges gagnés par l’essoufflement",
-     "desc": "Mardi 1ᵉʳ décembre, la mobilisation à l’appel de l’intersyndicale de la fonction publique, rejointe par les salariés du privé, a rassemblé 48 000 personnes, selon le ministère de l’intérieur, plus de 100 000, selon la…",
-     "link": "https://www.lemonde.fr/politique/article/2026/12/01/mobilisations-sociales-entre-epuisement-et-espoir-de-rebond-des-corteges-gagnes-par-l-essoufflement_6817282_823448.html",
+     "title": "Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot",
+     "desc": "Face aux perspectives ténues d’une primaire de la droite et du centre et aux sondages défavorables qui posent la question de son éventuel retrait, le candidat Renaissance maintient la pression sur Edouard Philippe.",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-tente-de-maintenir-tant-bien-que-mal-sa-campagne-a-flot_6817611_823448.html",
      "source": "Le Monde",
-     "date": "2026-12-01T19:32:07+00:00"
+     "date": "2026-12-02T21:17:41+00:00"
     },
     {
-     "title": "Dans l’enfer carcéral israélien : « Les gardiens veulent briser votre âme »",
-     "desc": "Le pouvoir israélien assume une politique de déshumanisation des détenus palestiniens depuis le 7-Octobre. Victimes de tortures répétées, certains d’entre eux témoignent des violences physiques, psychologiques ou…",
-     "link": "https://www.lemonde.fr/international/article/2026/12/01/dans-l-enfer-carceral-israelien-les-gardiens-veulent-briser-votre-ame_6817277_3210.html",
-     "source": "Le Monde",
-     "date": "2026-12-01T19:00:02+00:00"
-    },
-    {
-     "title": "Disparition de Marion Wagon : ce que l'on sait de l'agriculteur qui possède la propriété sur laquelle des fouilles sont menées",
-     "desc": "Les enquêteurs ont repris mardi des fouilles censées durer \"plusieurs jours\", à une dizaine de kilomètres d'Agen, dans le cadre de l'enquête sur la disparition de Marion Wagon en 1996. Elle était âgée de 10 ans.",
-     "link": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html#xtor=RSS-3-[lestitres]",
+     "title": "\"Je ne sais pas quand je pourrai me regarder dans un miroir\" : près d'un an après l'incendie de Crans-Montana, le long combat des rescapés pour se reconstruire",
+     "desc": "A l'approche du premier anniversaire de l'incendie du bar Le Constellation, qui a fait 41 morts et 115 blessés dans la station de ski suisse, Pauline, 26 ans, et Hugo, 20 ans, racontent leur quotidien, marqué par les…",
+     "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/temoignages-je-ne-sais-pas-quand-je-pourrai-me-regarder-dans-un-miroir-pres-d-un-an-apres-l-incendie-de-crans-montana-le-long-combat-des-rescapes-pour-se-reconstruire_8311287.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-01T18:34:57+00:00"
+     "date": "2026-12-02T19:49:22+00:00"
     },
     {
-     "title": "Présidentielle 2027 : dans leur accord avec LFI, les Verts décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN",
-     "desc": "L’« accord de coalition », présenté lundi 30 novembre, promet certes de maintenir l’aide à l’Ukraine et met de côté « la désobéissance » aux traités européens, mais prévoit bien une sortie de la France de l’alliance…",
-     "link": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html",
-     "source": "Le Monde",
-     "date": "2026-12-01T17:45:38+00:00"
-    },
-    {
-     "title": "EN DIRECT, guerre en Ukraine : « Aucune attaque contre nos villes et nos communautés ne pourra détruire notre unité », affirme Volodymyr Zelensky",
-     "desc": "A Kiev, une attaque russe de grande ampleur a fait au moins cinq morts et des dizaines de blessés mardi matin. Six établissements scolaires ont été endommagés ainsi que la résidence de l’ambassadeur britannique.",
-     "link": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-aucune-attaque-contre-nos-villes-et-nos-communautes-ne-pourra-detruire-notre-unite-affirme-volodymyr-zelensky_6816226_3210.html",
-     "source": "Le Monde",
-     "date": "2026-12-01T17:26:56+00:00"
-    },
-    {
-     "title": "\"Les gens se sont habitués\" : pourquoi une arrivée de Vox au pouvoir n'est plus taboue en Espagne, cinquante ans après la fin du franquisme",
-     "desc": "Sans majorité absolue à l'issue des législatives, les conservateurs devraient s'allier avec la formation d'extrême droite pour remplacer le socialiste Pedro Sanchez au pouvoir.",
-     "link": "https://www.franceinfo.fr/monde/espagne/les-gens-se-sont-habitues-pourquoi-une-arrivee-de-vox-au-pouvoir-n-est-plus-taboue-en-espagne-cinquante-ans-apres-la-fin-du-franquisme_8309316.html#xtor=RSS-3-[lestitres]",
+     "title": "Sébastien Lecornu a l'intention de procéder à un remaniement du gouvernement en janvier",
+     "desc": "La mesure pourrait redessiner les contours de l'exécutif dès le début de l'année. Le Premier ministre Sébastien Lecornu envisage un remaniement gouvernemental pour le mois de janvier, une information du journal \"Le…",
+     "link": "https://www.franceinfo.fr/politique/remaniement/sebastien-lecornu-a-l-intention-de-proceder-a-un-remaniement-du-gouvernement-en-janvier_8311674.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-01T17:22:28+00:00"
+     "date": "2026-12-02T19:43:49+00:00"
     },
     {
-     "title": "Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?",
-     "desc": "Les deux thèmes les plus évoqués par les principaux candidats à la présidentielle, à quatre mois du premier tour, sont l'emploi et les inégalités.",
-     "link": "https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html#xtor=RSS-3-[lestitres]",
-     "source": "franceinfo",
-     "date": "2026-12-01T17:07:57+00:00"
-    },
-    {
-     "title": "L’Observatoire des inégalités met en cause la responsabilité des politiques publiques dans la hausse de la pauvreté en France",
-     "desc": "Dans son rapport bisannuel qu’il publie mardi 2 décembre, l’organisme indépendant évoque plusieurs causes à l’augmentation de la part de population qui vit sous le seuil de pauvreté, dont la démographie, mais aussi la…",
-     "link": "https://www.lemonde.fr/societe/article/2026/12/01/l-observatoire-des-inegalites-met-en-cause-la-responsabilite-des-politiques-publiques-dans-la-hausse-de-la-pauvrete-en-france_6817259_3224.html",
+     "title": "Procès de l’explosion de la rue de Trévise : la Ville de Paris demande le bénéfice du doute",
+     "desc": "Dans leur plaidoirie, les avocats de la Ville de Paris ont mis en lumière les failles de l’instruction et des expertises pour tenter de démontrer que la collectivité ne pouvait être jugée responsable de manière certaine…",
+     "link": "https://www.lemonde.fr/societe/article/2026/12/02/proces-de-l-explosion-de-la-rue-de-trevise-la-ville-de-paris-demande-le-benefice-du-doute_6817601_3224.html",
      "source": "Le Monde",
-     "date": "2026-12-01T17:05:03+00:00"
+     "date": "2026-12-02T19:00:00+00:00"
     },
     {
-     "title": "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles",
-     "desc": "La cour d'appel de Paris a considéré que le régime libyen qui a succédé à Mouammar Kadhafi \"était légitime à demander des comptes\". Elle a aussi condamné l'ex-chef de l'Etat et ses anciens collaborateurs à verser 7 000…",
-     "link": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html#xtor=RSS-3-[lestitres]",
-     "source": "franceinfo",
-     "date": "2026-12-01T16:08:33+00:00"
-    },
-    {
-     "title": "Géopolitique des data centers : « Les pays nordiques pourraient constituer une sorte d’“OPEP de la puissance de calcul” »",
-     "desc": "Dans un entretien au « Monde », le chercheur finlandais Vili Lehdonvirta dresse un état des lieux des infrastructures informatiques pour les capacités de calcul dans le monde. Les Etats-Unis concentrent actuellement 40…",
-     "link": "https://www.lemonde.fr/international/article/2026/12/01/geopolitique-des-data-centers-les-pays-nordiques-pourraient-constituer-une-sorte-d-opep-de-la-puissance-de-calcul_6817204_3210.html",
+     "title": "Haute fonction publique : le bilan encore mitigé de la réforme de l’ENA voulue par Emmanuel Macron",
+     "desc": "L’objectif de « diversification sociale, géographique et académique » de l’Institut national du service public, sur lequel insistait le premier ministre Sébastien Lecornu en mai, « n’est que marginalement réalisé »,…",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/02/haute-fonction-publique-le-bilan-encore-mitige-de-la-reforme-de-l-ena-voulue-par-emmanuel-macron_6817600_823448.html",
      "source": "Le Monde",
-     "date": "2026-12-01T13:00:03+00:00"
+     "date": "2026-12-02T18:54:36+00:00"
+    },
+    {
+     "title": "Patrick Baudouin, président d’honneur de la LDH : « Personne ne pourra prétendre ne pas avoir vu venir la fin de la liberté associative »",
+     "desc": "Après les invectives de Marine Le Pen contre la Ligue des droits de l’homme, le 16 novembre, l’avocat revient, dans une tribune au « Monde », sur sa longue expérience de la défense des droits humains et alerte sur leur…",
+     "link": "https://www.lemonde.fr/idees/article/2026/12/02/patrick-baudouin-president-d-honneur-de-la-ldh-personne-ne-pourra-pretendre-ne-pas-avoir-vu-venir-la-fin-de-la-liberte-associative_6817599_3232.html",
+     "source": "Le Monde",
+     "date": "2026-12-02T18:53:11+00:00"
+    },
+    {
+     "title": "Le Pentagone accuse la Chine d’avoir testé « une arme » dans l’espace, en plein débat sur une hausse inédite du budget de l’US Space Force",
+     "desc": "Les Etats-Unis n’ont pas précisé la nature de l’arme spatiale que la Chine aurait récemment testée. Cette annonce survient alors que les Américains ont annoncé eux-mêmes il y a deux mois disposer « d’armes de contrôle…",
+     "link": "https://www.lemonde.fr/international/article/2026/12/02/le-pentagone-accuse-la-chine-d-avoir-teste-une-arme-dans-l-espace-en-plein-debat-sur-une-hausse-inedite-du-budget-de-l-us-space-force_6817598_3210.html",
+     "source": "Le Monde",
+     "date": "2026-12-02T18:30:08+00:00"
+    },
+    {
+     "title": "Dans une interview à \"Valeurs actuelles\", Marine Le Pen assure qu'\"il n'y a aucune chance\" qu'elle ne soit pas candidate à la présidentielle, malgré sa situation judiciaire encore floue",
+     "desc": "Dans un long entretien à l'hebdomadaire, la candidate du Rassemblement national soutient qu'elle sera bien sur la ligne de départ en 2027, alors que la Cour de cassation doit se prononcer prochainement sur sa…",
+     "link": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-[lestitres]",
+     "source": "franceinfo",
+     "date": "2026-12-02T18:05:02+00:00"
+    },
+    {
+     "title": "“Ça plie le match à droite” : David Lisnard au second tour dans un sondage, un virage dans la campagne présidentielle",
+     "desc": "Même si tous les acteurs de la campagne restent prudents par rapport à un sondage publié à cinq mois de l'élection, la possibilité de la présence de David Lisnard au second tour pourrait bouleverser les stratégies…",
+     "link": "https://www.franceinfo.fr/elections/ca-plie-le-match-a-droite-david-lisnard-au-second-tour-dans-un-sondage-un-virage-dans-la-campagne-presidentielle_8311014.html#xtor=RSS-3-[lestitres]",
+     "source": "franceinfo",
+     "date": "2026-12-02T17:44:39+00:00"
     }
    ]
   },
@@ -96,88 +96,88 @@
    "title": "Économie",
    "items": [
     {
-     "title": "Plus d'un million de fonctionnaires sont-ils vraiment payés sous le Smic, comme l'affirment les syndicats ?",
-     "desc": "Le Smic est revalorisé de 1,6 % ce 1er décembre. Mais pour les syndicats, cette mesure va cependant laisser de côté beaucoup de monde. Plus d'un million d'agents de la fonction publique seraient payés en dessous du Smic.",
-     "link": "https://www.franceinfo.fr/vrai-ou-fake/plus-d-un-million-de-fonctionnaires-sont-ils-vraiment-payes-sous-le-smic-comme-l-affirment-les-syndicats_8309991.html#xtor=RSS-3-%5Beconomie%5D",
-     "source": "franceinfo",
-     "date": "2026-12-01T20:24:26+00:00"
-    },
-    {
-     "title": "Les retraités suisses touchent pour la première fois un 13e mois",
-     "desc": "En Suisse il y a du nouveau du côté des retraites. En décembre, 2,6 millions de retraités touchent pour la première fois un treizième mois de pension. Coût de la mesure : 4 milliards d’euros par an. Son financement à…",
-     "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/les-retraites-suisses-touchent-pour-la-premiere-fois-un-13e-mois_8310012.html#xtor=RSS-3-%5Beconomie%5D",
-     "source": "franceinfo",
-     "date": "2026-12-01T20:23:40+00:00"
-    },
-    {
-     "title": "Dans la fonction publique, l’unité syndicale tient bon malgré l’échéance des élections professionnelles",
-     "desc": "Face aux difficultés salariales des agents publics, la logique de rassemblement semble avoir pris le pas sur les rivalités électorales. Le scrutin du 10 décembre n’en demeure pas moins déterminant et lourd d’enjeux.",
-     "link": "https://www.lemonde.fr/politique/article/2026/12/01/dans-la-fonction-publique-l-unite-syndicale-tient-bon-malgre-l-echeance-des-elections-professionnelles_6817286_823448.html",
+     "title": "Affaire Nvidia : le ministre du commerce américain sera auditionné par le Congrès",
+     "desc": "Howard Lutnick a accepté de témoigner sous serment, le 17 décembre, devant le comité des affaires bancaires du Sénat, a fait savoir mercredi son ministère. Il devrait être interrogé sur son rôle dans l’acquisition de…",
+     "link": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-le-ministre-du-commerce-americain-sera-auditionne-par-le-congres_6817705_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-01T20:13:27+00:00"
+     "date": "2026-12-03T00:36:21+00:00"
     },
     {
-     "title": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
-     "desc": "\"Qui a travaillé sur cette note ? Quels services avez-vous mobilisés ? Quels moyens publics ont été utilisés ?\", a demandé l'élu du Rassemblement national, qui a promis une saisine au titre de l'article 40 du code de…",
-     "link": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-%5Beconomie%5D",
+     "title": "Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs",
+     "desc": "Cet appel intervient au lendemain d'une nouvelle journée de mobilisation et tandis que des appels à manifester circulent pour le 19 décembre.",
+     "link": "https://www.franceinfo.fr/economie/greve/greve/les-organisations-patronales-demandent-une-treve-des-manifestations-jusqu-a-la-fin-des-fetes-de-fin-d-annee-pour-laisser-travailler-les-artisans-commercants-et-restaurateurs_8311767.html#xtor=RSS-3-%5Beconomie%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T20:07:52+00:00"
+     "date": "2026-12-02T21:54:23+00:00"
     },
     {
-     "title": "Les voitures électriques pour la première fois tête du marché du neuf en France",
-     "desc": "C'est une première en France. En novembre, les voitures 100% électriques sont passées en tête des ventes sur le marché du neuf. Elles représentent 47% des immatriculations.",
-     "link": "https://www.franceinfo.fr/economie/automobile/les-voitures-electriques-pour-la-premiere-fois-tete-du-marche-du-neuf-en-france_8310006.html#xtor=RSS-3-%5Beconomie%5D",
+     "title": "Les députés rejettent à nouveau le projet de budget de la Sécurité sociale en commission",
+     "desc": "Le texte doit être examiné en nouvelle lecture à partir de mardi en séance à l'Assemblée nationale. Son adoption pourrait passer par l'utilisation de l'article 49.3, pour la première fois de cette séquence budgétaire.",
+     "link": "https://www.franceinfo.fr/economie/budget/les-deputes-rejettent-a-nouveau-le-projet-de-budget-de-la-securite-sociale-en-commission_8311707.html#xtor=RSS-3-%5Beconomie%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T20:00:41+00:00"
+     "date": "2026-12-02T20:37:13+00:00"
     },
     {
-     "title": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
-     "desc": "L’actuelle présidente de la Banque centrale européenne devrait être nommée à la tête du Forum économique mondial vendredi 4 décembre.",
-     "link": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
-     "source": "Le Monde",
-     "date": "2026-12-01T19:45:04+00:00"
-    },
-    {
-     "title": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
-     "desc": "Alors que le géant américain fait face à un scandale impliquant son patron, le président français a assuré qu’il n’y avait « aucun risque de sécurité [avec Nvidia] en ce qui concernait la France ».",
-     "link": "https://www.lemonde.fr/politique/article/2026/12/01/emmanuel-macron-appelle-a-reduire-la-forte-dependance-de-l-europe-envers-nvidia_6817281_823448.html",
-     "source": "Le Monde",
-     "date": "2026-12-01T19:21:52+00:00"
-    },
-    {
-     "title": "L’Europe tente de préserver son industrie automobile face à l’offensive des constructeurs chinois de véhicules électriques",
-     "desc": "Le ministre délégué à l’industrie, Sébastien Martin, défend le projet d’accord européen qui prévoit un minimum de composants « made in Europe » dans les voitures. Il milite pour accueillir les constructeurs chinois et…",
-     "link": "https://www.lemonde.fr/economie/article/2026/12/01/sebastien-martin-ministre-delegue-a-l-industrie-sans-l-accord-franco-allemand-sur-l-automobile-byd-n-aurait-pas-choisi-la-france_6817280_3234.html",
-     "source": "Le Monde",
-     "date": "2026-12-01T19:15:10+00:00"
-    },
-    {
-     "title": "Alstom, qui pâtit de ses retards de livraison, réorganise sa production et son ingénierie",
-     "desc": "L’objectif du constructeur ferroviaire est de mettre en place une organisation plus efficace, alors que l’allongement de ses délais pour livrer ses commandes sont synonymes de revenus en baisse et de pénalités à verser…",
-     "link": "https://www.lemonde.fr/economie/article/2026/12/01/alstom-reorganise-sa-production-et-son-ingenierie-pour-rendre-ses-commandes-rentables_6817273_3234.html",
-     "source": "Le Monde",
-     "date": "2026-12-01T18:25:26+00:00"
-    },
-    {
-     "title": "Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?",
-     "desc": "Les deux thèmes les plus évoqués par les principaux candidats à la présidentielle, à quatre mois du premier tour, sont l'emploi et les inégalités.",
-     "link": "https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html#xtor=RSS-3-%5Beconomie%5D",
+     "title": "Saint-Étienne : la mairie double le montant des chèques-cadeaux, les habitants font des heures d'attente pour en profiter",
+     "desc": "À Saint-Étienne, dans la Loire, la mairie propose aux habitants d'acheter jusqu'à 50 euros de chèques cadeaux pour obtenir le double à dépenser dans près de 400 commerces du centre-ville. Une opération à 200 000 euros…",
+     "link": "https://www.franceinfo.fr/economie/emploi/carriere/entreprendre/aides/saint-etienne-la-mairie-double-le-montant-des-cheques-cadeaux-les-habitants-font-des-heures-d-attente-pour-en-profiter_8311665.html#xtor=RSS-3-%5Beconomie%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T17:07:57+00:00"
+     "date": "2026-12-02T19:50:48+00:00"
     },
     {
-     "title": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
-     "desc": "Le fleuron européen des semi-conducteurs est confronté au risque d’un durcissement des restrictions américaines, qui l’empêcheraient de vendre des machines de fabrication de puces en Chine.",
-     "link": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
+     "title": "L’Elysée promeut une « équipe d’Europe » de l’IA industrielle, face à la domination sino-américaine",
+     "desc": "Emmanuel Macron a célébré, mercredi 2 décembre à Paris, des annonces d’investissements dans l’intelligence artificielle, au sommet Tech Creators réunissant entreprises et dirigeants européens. Les huit plus gros projets…",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/02/l-elysee-promeut-une-equipe-d-europe-de-l-ia-industrielle-face-a-la-domination-sino-americaine_6817602_3234.html",
      "source": "Le Monde",
-     "date": "2026-12-01T17:02:28+00:00"
+     "date": "2026-12-02T19:03:27+00:00"
     },
     {
-     "title": "A Montréal, une polémique à base de pâtes au fromage enflamme les débats sur les finances de la ville",
-     "desc": "La maire de Montréal a comparé le choix de consommer des \"mac and cheese\" bon marché avec la rigueur budgétaire de la ville, provoquant de vives réactions.",
-     "link": "https://www.franceinfo.fr/monde/canada/quebec/a-montreal-une-polemique-a-base-de-pates-au-fromage-enflamme-les-debats-sur-les-finances-de-la-ville_8309331.html#xtor=RSS-3-%5Beconomie%5D",
+     "title": "\"Il faut juste oser\" : quand les jeunes se lancent dans l'entrepreneuriat",
+     "desc": "Élise Mekkaoui, dont l’entreprise aide les femmes touchées par l’endométriose, raconte ses débuts.",
+     "link": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/il-faut-juste-oser-quand-les-jeunes-se-lancent-dans-l-entrepreneuriat_8287379.html#xtor=RSS-3-%5Beconomie%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T16:10:04+00:00"
+     "date": "2026-12-02T17:47:20+00:00"
+    },
+    {
+     "title": "Arrêts maladie : la durée moyenne en France a augmenté de 23,5 %, soit plus fortement qu’ailleurs en Europe, selon l’OCDE",
+     "desc": "La France, qui était le septième pays de l’OCDE pour la durée des arrêts de travail en 2015, remonte à la cinquième place, mais reste derrière la Norvège (5,7 semaines), la Slovénie (5,1), l’Espagne (5) et la Finlande…",
+     "link": "https://www.lemonde.fr/societe/article/2026/12/02/en-france-la-duree-des-arrets-maladie-a-augmente-plus-fortement-qu-ailleurs-selon-l-ocde_6817591_3224.html",
+     "source": "Le Monde",
+     "date": "2026-12-02T17:35:02+00:00"
+    },
+    {
+     "title": "Eau du robinet, pain, plat venant de l'extérieur... Que peut-on faire gratuitement (ou pas) au restaurant ?",
+     "desc": "La condamnation d'un restaurant d'altitude savoyard pour avoir refusé de servir gratuitement de l'eau rappelle que les restaurateurs français ont un certain nombre d'obligations envers leurs clients.",
+     "link": "https://www.franceinfo.fr/economie/emploi/metiers/restauration-hotellerie-sports-loisirs/eau-du-robinet-pain-plat-venant-de-l-exterieur-que-peut-on-faire-gratuitement-ou-pas-au-restaurant_8310816.html#xtor=RSS-3-%5Beconomie%5D",
+     "source": "franceinfo",
+     "date": "2026-12-02T17:13:57+00:00"
+    },
+    {
+     "title": "Les dépenses fiscales pour l’agriculture doivent être mieux orientées, estime un rapport remis au premier ministre",
+     "desc": "A la demande de Sébastien Lecornu, deux députés ont passé à la loupe les plus de 3 milliards d’aides fiscales pour les agriculteurs.",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/02/les-depenses-fiscales-pour-l-agriculture-doivent-etre-mieux-orientees-estime-un-rapport-remis-au-premier-ministre_6817588_3234.html",
+     "source": "Le Monde",
+     "date": "2026-12-02T17:10:45+00:00"
+    },
+    {
+     "title": "Les appels à interdire la vente des peluches, poupées et robots animés par IA se multiplient",
+     "desc": "Les voix en faveur d’une régulation plus ferme, voire d’une interdiction, des peluches et poupées mues par intelligence artificielle se multiplient, en France comme à l’étranger.",
+     "link": "https://www.lemonde.fr/pixels/article/2026/12/02/les-jouets-animes-par-ia-de-plus-en-plus-decries-pour-leurs-risques-de-dependance-des-enfants-ou-sur-la-vie-privee_6817583_4408996.html",
+     "source": "Le Monde",
+     "date": "2026-12-02T16:46:23+00:00"
+    },
+    {
+     "title": "En grève illimitée, les remorqueurs du port de Saint-Nazaire s'opposent à une décision européenne",
+     "desc": "Les marins veulent protéger leurs acquis sociaux liés au pavillon national. Sans accord rapide, les grévistes préviennent que la livraison de carburant et de gaz pour Noël pourrait être perturbée dans l'estuaire de la…",
+     "link": "https://www.franceinfo.fr/economie/greve/les-remorqueurs-du-port-de-saint-nazaire-en-greve-illimitee-et-s-opposent-a-une-decision-europeenne_8311440.html#xtor=RSS-3-%5Beconomie%5D",
+     "source": "franceinfo",
+     "date": "2026-12-02T16:25:00+00:00"
+    },
+    {
+     "title": "BRED Banque populaire suspend l’accès à son site Internet et à son appli après une attaque informatique et « une fuite de données »",
+     "desc": "La BRED assure qu’« aucun impact financier ni aucune opération frauduleuse en lien avec cet incident n’a été identifié à ce stade » et qu’il n’y a « aucune comparaison » à faire avec la cyberattaque qui a touché la…",
+     "link": "https://www.lemonde.fr/pixels/article/2026/12/02/la-bred-suspend-l-acces-a-son-site-internet-et-a-son-appli-apres-avoir-ete-visee-par-une-attaque-informatique_6817572_4408996.html",
+     "source": "Le Monde",
+     "date": "2026-12-02T15:53:50+00:00"
     }
    ]
   },
@@ -186,74 +186,74 @@
    "title": "Monde",
    "items": [
     {
-     "title": "Nvidia : Jensen Huang auditionné par le Congrès américain",
-     "desc": "Le patron de Nvidia a dû s’expliquer devant des membres du Congrès américain mardi 1 décembre. Il a assuré ne pas avoir transmis d’informations sensibles à sa maitresse chinoise soupçonnée d’espionnage. Empêtré dans un…",
-     "link": "https://www.franceinfo.fr/internet/nvidia/nvidia-jensen-huang-auditionne-par-le-congres-americain_8310087.html#xtor=RSS-3-%5Bmonde%5D",
-     "source": "franceinfo",
-     "date": "2026-12-01T20:46:46+00:00"
-    },
-    {
-     "title": "Incendies, tags, vandalisme… Des sites chrétiens attaqués par des colons israéliens en Cisjordanie occupée",
-     "desc": "Trois lieux de culte chrétiens ont été attaqués en une nuit en Cisjordanie occupée. Les autorités religieuses accusent des colons israéliens. Une église a été incendiée, avec des mots en hébreu inscrits sur ses murs :…",
-     "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-tags-vandalisme-des-sites-chretiens-attaques-par-des-colons-israeliens-en-cisjordanie-occupee_8310003.html#xtor=RSS-3-%5Bmonde%5D",
-     "source": "franceinfo",
-     "date": "2026-12-01T20:40:43+00:00"
-    },
-    {
-     "title": "Nvidia : Jensen Huang devant le Congrès américain",
-     "desc": "Jensen Huang, patron de Nvidia, a dû s’expliquer devant des membres du Congrès américain ce mardi 1 décembre. Il a assuré ne pas avoir transmis d’informations sensibles à sa maîtresse chinoise soupçonnée d’espionnage.…",
-     "link": "https://www.franceinfo.fr/internet/nvidia/nvidia-jensen-huang-devant-le-congres-americain_8310081.html#xtor=RSS-3-%5Bmonde%5D",
-     "source": "franceinfo",
-     "date": "2026-12-01T20:35:59+00:00"
-    },
-    {
-     "title": "Le Sénégal appelle la France à \"ouvrir l'intégralité des archives\" sur le massacre de tirailleurs à Thiaroye en 1944",
-     "desc": "Des zones d'ombre subsistent encore sur les circonstances du massacre, le nombre de tirailleurs tués, leur identité, le lieu de leur inhumation.",
-     "link": "https://www.franceinfo.fr/monde/afrique/senegal/le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives-sur-le-massacre-de-tirailleurs-a-thiaroye-en-1944_8310045.html#xtor=RSS-3-%5Bmonde%5D",
-     "source": "franceinfo",
-     "date": "2026-12-01T20:35:21+00:00"
-    },
-    {
-     "title": "Royaume-Uni : enquête sur un colis suspect dans une base aérienne utilisée par l’armée américaine",
-     "desc": "Exploitée par l’armée de l’air américaine, la base de Molesworth, au nord de Londres, abrite un centre de renseignement de l’OTAN. Les services d’urgence étaient sur place mardi, selon le ministère de la défense…",
-     "link": "https://www.lemonde.fr/international/article/2026/12/01/royaume-uni-enquete-sur-un-colis-suspect-dans-une-base-aerienne-utilisee-par-l-armee-americaine_6817287_3210.html",
+     "title": "Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009",
+     "desc": "Une cour d’appel a estimé que le juge de première instance ayant prononcé, lundi, la suspension de l’exécution avait commis une « erreur juridique ». La fusillade, commise sur une base militaire texane, s’était soldée…",
+     "link": "https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-01T20:23:53+00:00"
+     "date": "2026-12-03T00:46:40+00:00"
     },
     {
-     "title": "Réélu chef des démocrates au Sénat américain, Chuck Schumer se dit investi d'une \"lourde responsabilité\" face à Donald Trump",
-     "desc": "L'élu new-yorkais était le grand favori du scrutin à huis clos, qui l'opposait au sénateur du Maryland Chris Van Hollen.",
-     "link": "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/chuck-schumer-reelu-chef-des-democrates-au-senat-americain-se-dit-investi-d-une-lourde-responsabilite-face-a-donald-trump_8309997.html#xtor=RSS-3-%5Bmonde%5D",
+     "title": "En Espagne, Pedro Sanchez rattrapé par une enquête visant le Parti socialiste",
+     "desc": "Dans un rapport rendu public mercredi, la garde civile espagnole pointe le rôle du premier ministre sortant dans une présumée officine interférant dans les dossiers judiciaires concernant ses proches. Le chef du…",
+     "link": "https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html",
+     "source": "Le Monde",
+     "date": "2026-12-02T23:19:38+00:00"
+    },
+    {
+     "title": "L'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé en France et a été placé en rétention",
+     "desc": "Cet ancien conseiller de l'ex-président syrien Bachar Al-Assad est suspecté d'avoir joué un rôle dans les attaques chimiques contre la population syrienne en 2013.",
+     "link": "https://www.franceinfo.fr/monde/revolte-en-syrie/l-ex-general-syrien-bassam-al-hassan-soupconne-de-complicite-de-crimes-contre-l-humanite-et-de-guerre-est-arrive-en-france-et-a-ete-place-en-retention_8311794.html#xtor=RSS-3-%5Bmonde%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T19:56:32+00:00"
+     "date": "2026-12-02T22:56:54+00:00"
     },
     {
-     "title": "Massacre de Thiaroye : le Sénégal appelle la France à « ouvrir l’intégralité des archives »",
-     "desc": "Alors que le Sénégal réclame la transparence sur le massacre de Thiaroye, des chercheurs estiment que le nombre réel de victimes pourrait être bien supérieur aux chiffres officiels avancés jusqu’ici.",
-     "link": "https://www.lemonde.fr/international/article/2026/12/01/massacre-de-thiaroye-le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives_6817284_3210.html",
-     "source": "Le Monde",
-     "date": "2026-12-01T19:56:16+00:00"
-    },
-    {
-     "title": "Kiev visée par une attaque russe d'ampleur : une quarantaine de missiles tirés, au moins cinq morts et 54 blessés",
-     "desc": "L'Ukraine est à nouveau sous le feu des missiles russes, mardi 1er décembre. À Kiev, de puissantes explosions ont retenti en plein jour peu après l'alerte aérienne. Le bilan provisoire est lourd.",
-     "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-visee-par-une-attaque-russe-d-ampleur-une-quarantaine-de-missiles-tires-au-moins-cinq-morts-et-54-blesses_8310000.html#xtor=RSS-3-%5Bmonde%5D",
+     "title": "Une crise de dernière minute complique la voie de Gadi Eisenkot vers la formation d'un gouvernement en Israël",
+     "desc": "L'ex-Premier ministre Naftali Bennett, allié clé de Gadi Eisenkot, a menacé de lui retirer son soutien s'il tentait de former un gouvernement dépendant de l'appui de la Liste unifiée, le principal parti arabe israélien.",
+     "link": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/une-crise-de-derniere-minute-complique-la-voie-de-gadi-eisenkot-vers-la-formation-d-un-gouvernement-en-israel_8311788.html#xtor=RSS-3-%5Bmonde%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T19:38:18+00:00"
+     "date": "2026-12-02T22:36:33+00:00"
     },
     {
-     "title": "Kim Jong-un, reçu avec faste en Chine, joue sur la concurrence entre grandes puissances",
-     "desc": "Le dirigeant nord-coréen a été accueilli le 1ᵉʳ décembre par le président chinois Xi Jinping avec les honneurs d’une visite d’Etat, alors que le président américain Donald Trump lui fait des appels du pied. Chacun des…",
-     "link": "https://www.lemonde.fr/international/article/2026/12/01/recu-avec-faste-a-pekin-kim-jong-un-joue-sur-la-concurrence-entre-grandes-puissances_6817276_3210.html",
-     "source": "Le Monde",
-     "date": "2026-12-01T18:30:36+00:00"
+     "title": "Somalie : au cœur d'un pays ravagé par la guerre, le combat quotidien des familles pour se nourrir en pleine famine",
+     "desc": "En Somalie, plus de 3 millions de personnes vivent dans des camps de déplacés, confrontées à la faim et à la précarité. Entre conflits armés, sécheresses répétées et manque de ressources, les familles peinent à se…",
+     "link": "https://www.franceinfo.fr/monde/afrique/somalie/somalie-au-c-ur-d-un-pays-ravage-par-la-guerre-le-combat-quotidien-des-familles-pour-se-nourrir-en-pleine-famine_8311773.html#xtor=RSS-3-%5Bmonde%5D",
+     "source": "franceinfo",
+     "date": "2026-12-02T22:08:10+00:00"
     },
     {
-     "title": "Mazen Rantisi, médecin palestinien, ancien détenu : il faut que « le monde sache ce qui se passe » dans les prisons israéliennes",
-     "desc": "Accusé d’avoir dirigé une ONG spécialisée dans les soins médicaux, ce médecin de 70 ans, emprisonné pendant quatre mois dans la prison d’Ofer, raconte les conditions de son incarcération.",
-     "link": "https://www.lemonde.fr/international/article/2026/12/01/mazen-rantisi-medecin-palestinien-ancien-detenu-il-faut-que-le-monde-sache-ce-qui-se-passe-dans-les-prisons-israeliennes_6817275_3210.html",
+     "title": "Chili : les 14 sportifs français accusés d'avoir dégradé un site archéologique libérés",
+     "desc": "Une libération sous conditions. Au Chili, les 14 sportifs français arrêtés pour être entrés illégalement sur un site archéologique protégé échappent à la prison. Ils ont dû s’excuser et s’acquitter d’une amende globale…",
+     "link": "https://www.franceinfo.fr/faits-divers/justice-proces/chili-les-14-sportifs-francais-accuses-d-avoir-degrade-un-site-archeologique-liberes_8311782.html#xtor=RSS-3-%5Bmonde%5D",
+     "source": "franceinfo",
+     "date": "2026-12-02T21:59:43+00:00"
+    },
+    {
+     "title": "La Chine teste-t-elle une nouvelle arme capable d'attaquer des satellites dans l'espace ?",
+     "desc": "Qu’a voulu tester la Chine à quelques centaines de kilomètres au-dessus de nos têtes ? Selon le Pentagone, Pékin a expérimenté une arme dans l’espace. L’essai aurait eu lieu fin octobre, avec un engin capable de frapper…",
+     "link": "https://www.franceinfo.fr/monde/chine/la-chine-teste-t-elle-une-nouvelle-arme-capable-d-attaquer-des-satellites-dans-l-espace_8311758.html#xtor=RSS-3-%5Bmonde%5D",
+     "source": "franceinfo",
+     "date": "2026-12-02T21:44:45+00:00"
+    },
+    {
+     "title": "Mort de Warren Buffett : le milliardaire qui voulait taxer les riches inspire les \"millionnaires patriotes\" en France",
+     "desc": "Décédé à 96 ans, Warren Buffett a consacré une grande partie de sa fortune à la philanthropie et défendu une fiscalité plus juste. En France, Maxime Kurkdjian, membre des \"millionnaires patriotes\", réclame lui aussi une…",
+     "link": "https://www.franceinfo.fr/monde/usa/mort-de-warren-buffett-le-milliardaire-qui-voulait-taxer-les-riches-inspire-les-millionnaires-patriotes-en-france_8311743.html#xtor=RSS-3-%5Bmonde%5D",
+     "source": "franceinfo",
+     "date": "2026-12-02T21:23:18+00:00"
+    },
+    {
+     "title": "Donald Trump autorise l’aide militaire américaine à la Syrie, nouvelle étape dans le rétablissement des relations entre les deux pays",
+     "desc": "Depuis l’arrivée au pouvoir du président syrien, Ahmed Al-Charaa, un ancien djihadiste devenu chef d’Etat après avoir renversé en quelques semaines Bachar Al-Assad, en décembre 2024, les Etats-Unis ont progressivement…",
+     "link": "https://www.lemonde.fr/international/article/2026/12/02/donald-trump-autorise-l-aide-militaire-americaine-a-la-syrie-nouvelle-etape-dans-le-retablissement-des-relations-entre-les-deux-pays_6817610_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-01T18:30:07+00:00"
+     "date": "2026-12-02T20:59:18+00:00"
+    },
+    {
+     "title": "L’ex-général syrien Bassam Al-Hassan, accusé de crimes contre l’humanité, est arrivé en France et placé en rétention",
+     "desc": "Conseiller de Bachar Al-Assad et impliqué dans le développement d’armes chimiques, Bassam Al-Hassan a été arrêté à Beyrouth avant d’être extradé vers la France à la demande du Parquet national antiterroriste.",
+     "link": "https://www.lemonde.fr/international/article/2026/12/02/l-ex-general-syrien-bassam-al-hassan-accuse-de-crimes-contre-l-humanite-est-arrive-en-france-et-place-en-retention_6817607_3210.html",
+     "source": "Le Monde",
+     "date": "2026-12-02T20:02:01+00:00"
     }
    ]
   },
@@ -262,46 +262,46 @@
    "title": "Sport",
    "items": [
     {
-     "title": "INFO RADIO FRANCE. Quatre mois d'absence pour le joueur de rugby Louis Bielle-Biarrey après sa blessure avec le XV de France",
-     "desc": "Victime d'une fracture du péroné dimanche lors de la finale du Championnat des nations face à l'Afrique du Sud, l'ailier international Louis Bielle-Biarrey sera éloigné des terrains pendant quatre mois.",
-     "link": "https://www.franceinfo.fr/sports/rugby/info-radio-france-quatre-mois-d-absence-pour-le-joueur-de-rugby-louis-bielle-biarrey-apres-sa-blessure-avec-le-xv-de-france_8309988.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Evolution de l'entraînement, concurrence, prize money... Pourquoi autant de records du monde tombent lors des Mondiaux de natation en petit bassin",
+     "desc": "Lors de la première journée des championnats du monde à Pékin, six records du monde ont été battus mardi. Mercredi, six autres marques ont été améliorées.",
+     "link": "https://www.franceinfo.fr/sports/natation/evolution-de-l-entrainement-concurrence-prize-money-pourquoi-autant-de-records-du-monde-tombent-lors-des-mondiaux-de-natation-en-petit-bassin_8309505.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T19:12:36+00:00"
+     "date": "2026-12-02T15:44:48+00:00"
     },
     {
-     "title": "\"C'est l'empereur de Chine\" : Alexandre Boyon et Camille Lacourt ont vibré devant Léon Marchand à Pékin",
-     "desc": "Pour sa première journée dans un championnat du monde en petit bassin, Léon Marchand a affolé le chronomètre, avec un nouveau record du monde et une médaille d'or, mardi, sur 200 m 4 nages. Aux commentaires, Alexandre…",
-     "link": "https://www.franceinfo.fr/sports/natation/leon-marchand/c-est-l-empereur-de-chine-alexandre-boyon-et-camille-lacourt-ont-vibre-devant-leon-marchand-a-pekin_8309760.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Le tenant du titre Nasser Al-Attiyah rejoint Ford pour disputer le Dakar 2027",
+     "desc": "Libre après l'arrêt du programme Dacia, le Qatarien a choisi le constructeur américain pour espérer décrocher son septième Dakar.",
+     "link": "https://www.franceinfo.fr/dakar/le-tenant-du-titre-nasser-al-attiyah-rejoint-ford-pour-disputer-le-dakar-2027_8311089.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T16:05:49+00:00"
+     "date": "2026-12-02T13:57:20+00:00"
     },
     {
-     "title": "Mondiaux de natation en petit bassin : Léon Marchand décroche l'or sur le 200 mètres quatre nages et bat le record",
-     "desc": "En Chine, c’est le retour dans les bassins du champion Léon Marchand. Il vient de s’offrir la médaille d’or sur le 200 mètres quatre nages, avec en prime un record du monde. Il participe en ce moment aux championnats du…",
-     "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/mondiaux-de-natation-en-petit-bassin-leon-marchand-decroche-l-or-sur-le-200-metres-quatre-nages-et-bat-le-record_8309682.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Béryl Gastaldello et Maxime Grousset qualifiés en finale du 100 m des Mondiaux de natation en petit bassin",
+     "desc": "Les deux nageurs tricolores se sont très bien placés pour jouer une médaille après leur performance en demi-finale mercredi à Pékin.",
+     "link": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/beryl-gastaldello-et-maxime-grousset-qualifies-en-finale-du-100-m-des-mondiaux-de-natation-en-petit-bassin_8311011.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T15:08:45+00:00"
+     "date": "2026-12-02T12:07:36+00:00"
     },
     {
-     "title": "Stressé avant sa première course, Léon Marchand ravi de son record du monde : \"Je suis très content d'être en forme\"",
-     "desc": "Pour la première fois engagé dans les championnats du monde en petit bassin, Léon Marchand a été au rendez-vous, à Pékin, mardi. En battant son propre record du monde du 200 m 4 nages, il a remporté une belle médaille…",
-     "link": "https://www.franceinfo.fr/sports/natation/stresse-avant-sa-premiere-course-leon-marchand-ravi-de-son-record-du-monde-je-suis-tres-content-d-etre-en-forme_8309496.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Quand la NCAA attire les jeunes joueuses françaises prometteuses",
+     "desc": "De nombreuses jeunes basketteuses françaises choisissent de jouer en NCAA au détriment du championnat français. Comment garder les futures stars en France, et ne pas investir sur la formation de jeunes joueuses sans…",
+     "link": "https://www.franceinfo.fr/sports/basket/quand-la-ncaa-attire-les-jeunes-joueuses-francaises-prometteuses_8310963.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T14:29:52+00:00"
+     "date": "2026-12-02T11:37:01+00:00"
     },
     {
-     "title": "Des places à 5 dollars pour la billetterie du Mondial féminin de football au Brésil",
-     "desc": "Très loin des tarifs astronomiques du dernier mondial de foot masculin, en Amérique du Nord, la billetterie du Mondial féminin, qui se tiendra l’été prochain au Brésil, ouvre ce mardi. Pour certains matchs achetés en…",
-     "link": "https://www.franceinfo.fr/sports/foot/des-places-a-5-dollars-pour-la-billetterie-du-mondial-feminin-de-football-au-bresil_8309565.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Antoine Dupont toujours motivé pour défendre son titre aux JO 2028 avec l'équipe de France de rugby à 7",
+     "desc": "Dans l'émission \"C à Vous\", le capitaine tricolore a de nouveau affirmé, mardi, qu'il avait envie de défendre son titre olympique acquis à Paris en 2024.",
+     "link": "https://www.franceinfo.fr/sports/rugby/antoine-dupont/antoine-dupont-toujours-motive-pour-defendre-son-titre-aux-jo-2028-avec-l-equipe-de-france-de-rugby-a-7_8310753.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T14:24:24+00:00"
+     "date": "2026-12-02T09:35:35+00:00"
     },
     {
-     "title": "Léon Marchand, un retour en or à Pékin",
-     "desc": "Léon Marchand a été sacré champion du monde du 200 m quatre nages en petit bassin, pulvérisant au passage son propre record du monde, mardi au premier jour de compétition à Pékin.",
-     "link": "https://www.franceinfo.fr/sports/natation/leon-marchand/leon-marchand-un-retour-en-or-a-pekin_8309595.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "\"J’avais pas mal de stress, j’ai réussi à l’évacuer\" : Léon Marchand en or sur le 200 mètres 4 nages à Pékin",
+     "desc": "À Pékin, Léon Marchand décroche l’or sur le 200 mètres 4 nages et pulvérise tout simplement son propre record du monde de près de 2 secondes. C’est son premier titre mondial en petit bassin.",
+     "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/j-avais-pas-mal-de-stress-j-ai-reussi-a-l-evacuer-leon-marchand-en-or-sur-le-200-metres-4-nages-a-pekin_8310141.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-01T13:43:02+00:00"
+     "date": "2026-12-01T22:09:37+00:00"
     }
    ]
   }
