@@ -1,93 +1,93 @@
 {
- "generatedAt": "2026-12-11T19:29:47.215312+00:00",
+ "generatedAt": "2026-12-12T18:08:18.697754+00:00",
  "sections": [
   {
    "id": "une",
    "title": "À la une",
    "items": [
     {
-     "title": "EN DIRECT : en déplacement aux Antilles, Emmanuel Macron doit prononcer un discours",
-     "desc": "Le chef de l’Etat est arrivé vendredi en Martinique, première étape d’une tournée de trois jours aux Antilles, qui le conduira également en Guadeloupe et à Saint-Martin.",
-     "link": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-en-deplacement-aux-antilles-emmanuel-macron-doit-prononcer-un-discours_6819389_823448.html",
-     "source": "Le Monde",
-     "date": "2026-12-11T19:17:13+00:00"
-    },
-    {
-     "title": "La Russie propose deux périodes de cessez-le-feu en Ukraine pour les fêtes de fin d'année, et un important échange de prisonniers",
-     "desc": "Le président américain Donald Trump a assuré que Vladimir Poutine avait accepté une trêve le 31 décembre et le 1er janvier, et une autre les 6 et 7 janvier, dates du Noël orthodoxe. Une autre trêve autour du 25 décembre…",
-     "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]",
+     "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
+     "desc": "Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi.",
+     "link": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-11T19:08:56+00:00"
+     "date": "2026-12-12T17:38:52+00:00"
     },
     {
-     "title": "L'ancien capitaine de l'équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans",
-     "desc": "Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d'une riche carrière.",
-     "link": "https://www.franceinfo.fr/sports/foot/l-ancien-capitaine-de-l-equipe-de-france-de-football-hugo-lloris-annonce-sa-retraite-a-39-ans_8325819.html#xtor=RSS-3-[lestitres]",
+     "title": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
+     "desc": "Ce nouvel incident survient dans un contexte délicat pour les systèmes informatiques du ministère de Bercy.",
+     "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-11T19:06:36+00:00"
+     "date": "2026-12-12T17:31:43+00:00"
     },
     {
-     "title": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
-     "desc": "Un général de brigade et deux officiers d’active figurent parmi les quatre morts de l’attentat commis vendredi 11 décembre. Le service de sécurité d’Ukraine attribue cet attentat à la Russie.",
-     "link": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
-     "source": "Le Monde",
-     "date": "2026-12-11T18:32:34+00:00"
-    },
-    {
-     "title": "Le nombre d'allocataires des minima sociaux a nettement augmenté en France en 2025, dont une hausse de 10,9% des bénéficiaires de l'allocation de solidarité spécifique",
-     "desc": "Au total, 34,8 milliards d'euros ont été versés en 2025 au titre des minima sociaux, soit 1,2% du produit intérieur brut (PIB).",
-     "link": "https://www.franceinfo.fr/economie/le-nombre-d-allocataires-des-minima-sociaux-a-nettement-augmente-en-france-en-2025-dont-une-hausse-de-10-9-des-beneficiaires-de-l-allocation-de-solidarite-specifique_8325726.html#xtor=RSS-3-[lestitres]",
+     "title": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
+     "desc": "Réunis samedi à Paris, les lycéens affichent leur détermination, malgré les annonces du gouvernement et à l'approche des épreuves du baccalauréat. Plusieurs nouvelles journées de mobilisation sont déjà prévues.",
+     "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-11T18:15:14+00:00"
+     "date": "2026-12-12T17:17:30+00:00"
     },
     {
-     "title": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
-     "desc": "Affectée par les coupes budgétaires, l’entreprise veut moduler la subvention des agences communales en fonction de la fréquentation et réduire le droit de veto des maires. Les élus refusent de conclure la négociation en…",
-     "link": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html",
+     "title": "Les 12 meilleurs livres de sciences à offrir pour Noël 2026",
+     "desc": "Du ciel aux abysses, en passant par l’Egypte antique, l’ornithologie ou les sciences naturelles, notre sélection d’ouvrages à déposer sous le sapin.",
+     "link": "https://www.lemonde.fr/sciences/article/2026/12/12/les-12-meilleurs-livres-de-sciences-a-offrir-pour-noel-2026_6821190_1650684.html",
      "source": "Le Monde",
-     "date": "2026-12-11T18:04:56+00:00"
+     "date": "2026-12-12T17:00:10+00:00"
     },
     {
-     "title": "L’équipe de France hérite de l'Islande, la Jamaïque et le Cameroun lors de la Coupe du monde féminine 2027",
-     "desc": "Le tirage au sort a réservé un programme clément aux Bleues pour la compétition planétaire du 24 juin au 25 juillet 2027 au Brésil.",
-     "link": "https://www.franceinfo.fr/sports/foot/equipe-de-france/l-equipe-de-france-herite-de-l-islande-la-jamaique-et-le-cameroun-lors-de-la-coupe-du-monde-feminine-2027_8325594.html#xtor=RSS-3-[lestitres]",
+     "title": "Invitations à des meetings, participation à des émissions, échanges avec les équipes de campagne… Comment les partis politiques cherchent à séduire les influenceurs",
+     "desc": "À quelques mois de la présidentielle de 2027, les partis politiques courtisent les influenceurs pour toucher de nouveaux électeurs. Jusqu'où peuvent-ils aller dans leurs relations avec ces créateurs de contenus ?",
+     "link": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-11T17:42:55+00:00"
+     "date": "2026-12-12T15:43:40+00:00"
     },
     {
-     "title": "Succession d’Antonio Guterres à la tête de l’ONU : Emmanuel Macron, en soutenant discrètement Lana Nusseibeh, la candidate émiratie, irrite le Quai d’Orsay",
-     "desc": "Lors d’un vote informel du Conseil de sécurité, le 30 novembre, Paris a cessé de s’opposer à la candidate émiratie au secrétariat général de l’ONU. Emmanuel Macron l’a depuis reçue discrètement à l’Elysée. Un mauvais…",
-     "link": "https://www.lemonde.fr/international/article/2026/12/11/succession-d-antonio-guterres-a-la-tete-de-l-onu-emmanuel-macron-en-soutenant-discretement-lana-nusseibeh-la-candidate-emiratie-irrite-le-quai-d-orsay_6820744_3210.html",
+     "title": "Quatre déserteurs russes racontent l’horreur de la guerre de Poutine : « Plus d’une centaine de soldats sont morts dans mes bras »",
+     "desc": "Réfugiés en France après avoir fui le front ukrainien, quatre soldats russes ont accepté que le photographe russe Sergei Stroitelev, lui-même exilé en Europe, capture la réalité de leur nouvelle vie. Ils se sont confiés…",
+     "link": "https://www.lemonde.fr/international/article/2026/12/12/quatre-deserteurs-russes-racontent-l-horreur-de-la-guerre-de-poutine-plus-d-une-centaine-de-soldats-sont-morts-dans-mes-bras_6821180_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-11T17:20:39+00:00"
+     "date": "2026-12-12T15:00:20+00:00"
     },
     {
-     "title": "Fin de « Groland » : retour sur trente-quatre ans d’émission, de « Nulle part ailleurs » au Canal+ de Vincent Bolloré",
-     "desc": "Exception dans le paysage audiovisuel, le programme satirique, lancé en 1992 sur Canal+, s’arrête samedi 12 décembre. La fin d’une aventure menée par Benoît Delépine, Gustave Kervern et Jules-Edouard Moustic.",
-     "link": "https://www.lemonde.fr/culture/article/2026/12/11/fin-de-groland-retour-sur-trente-quatre-ans-d-emission-de-nulle-part-ailleurs-au-canal-de-vincent-bollore_6820738_3246.html",
+     "title": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
+     "desc": "L’économiste Nicolas Dufrêne estime, dans une tribune au « Monde », que, à l’image de la bulle spéculative sur les tulipes hollandaises en 1637, celle du bitcoin a éclaté, car la plus-value économique et sociale de la…",
+     "link": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html",
      "source": "Le Monde",
-     "date": "2026-12-11T17:00:12+00:00"
+     "date": "2026-12-12T15:00:09+00:00"
     },
     {
-     "title": "Quelles sont les mesures prioritaires de Gadi Eisenkot, le nouveau Premier ministre israélien ?",
-     "desc": "Successeur de Benyamin Nétanyahou à la tête du gouvernement israélien après les élections législatives, Gadi Eisenkot marque déjà une rupture avec son prédécesseur en durcissant le ton face aux exactions des colons les…",
-     "link": "https://www.franceinfo.fr/monde/israel/quelles-sont-les-mesures-prioritaires-de-gadi-eisenkot-le-nouveau-premier-ministre-israelien_8325477.html#xtor=RSS-3-[lestitres]",
+     "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
+     "desc": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
+     "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-11T16:50:07+00:00"
+     "date": "2026-12-12T14:45:19+00:00"
     },
     {
-     "title": "Quel est le calendrier budgétaire, avec de nouvelles motions de censure débattues la semaine prochaine ?",
-     "desc": "L'examen du budget de la Sécurité sociale et de celui de l'Etat va se poursuivre à l'Assemblée nationale dès lundi. Le gouvernement devrait à nouveau recourir à plusieurs reprises à l'article 49.3 de la Constitution.",
-     "link": "https://www.franceinfo.fr/economie/budget/quel-est-le-calendrier-budgetaire-avec-de-nouvelles-motions-de-censure-debattues-la-semaine-prochaine_8324955.html#xtor=RSS-3-[lestitres]",
-     "source": "franceinfo",
-     "date": "2026-12-11T16:21:45+00:00"
-    },
-    {
-     "title": "Budget 2027 : la copie finale de Sébastien Lecornu avant de faire adopter le texte par le biais du 49.3",
-     "desc": "Le gouvernement a déposé 118 nouveaux amendements à son projet, sur lequel il a engagé sa responsabilité vendredi. Pour tenir le déficit, il compte relever la taxe sur les grandes entreprises et ponctionner lourdement…",
-     "link": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-la-copie-finale-de-sebastien-lecornu-avant-de-faire-adopter-le-texte-par-le-biais-du-49-3_6820729_823448.html",
+     "title": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie",
+     "desc": "Une « énorme explosion », suivie d’une « série de détonations extrêmement puissantes », a fait au moins 11 morts et plus de 1 600 blessés dans une usine d’explosifs. La Serbie a décrété un deuil national de trois jours.",
+     "link": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-11T16:21:07+00:00"
+     "date": "2026-12-12T14:33:28+00:00"
+    },
+    {
+     "title": "Belgique : le premier ministre conservateur, Bart De Wever, démissionne, sur fond de crise budgétaire",
+     "desc": "Face aux divergences profondes sur l’équilibre entre recettes et dépenses, le dirigeant flamand avait présenté une première fois sa démission au roi Philippe début novembre. Mais le souverain l’avait refusée.",
+     "link": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html",
+     "source": "Le Monde",
+     "date": "2026-12-12T14:10:31+00:00"
+    },
+    {
+     "title": "Jean-Luc Mélenchon, aux Antilles pour mobiliser en vue de la présidentielle, souhaite bonne chance à Emmanuel Macron \"pour sa tournée d'excuses\"",
+     "desc": "Arrivé à Fort-de-France samedi, le candidat insoumis entend notamment convaincre les abstentionnistes, dans des territoires où le sentiment d'être délaissé par l'État est fort.",
+     "link": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-aux-antilles-pour-mobiliser-en-vue-de-la-presidentielle-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses_8326326.html#xtor=RSS-3-[lestitres]",
+     "source": "franceinfo",
+     "date": "2026-12-12T07:19:08+00:00"
+    },
+    {
+     "title": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
+     "desc": "En quelques années seulement, l’intelligence artificielle s’est immiscée dans toutes nos projections, des plus intimes aux plus structurelles. Une révolution imposée par les milliardaires de la tech à leur profit, en…",
+     "link": "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html",
+     "source": "Le Monde",
+     "date": "2026-12-12T05:00:21+00:00"
     }
    ]
   },
@@ -96,81 +96,81 @@
    "title": "Économie",
    "items": [
     {
-     "title": "Le vapotage bientôt taxé dans toute l’Europe",
-     "desc": "Un accord pour harmoniser la fiscalité européenne a été trouvé, vendredi 11 décembre. La Commission européenne et les 27 Etats membres estiment qu’il faut utiliser l’arme fiscale pour réduire la consommation à presque…",
-     "link": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
+     "title": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
+     "desc": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol…",
+     "link": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html",
      "source": "Le Monde",
-     "date": "2026-12-11T19:24:25+00:00"
+     "date": "2026-12-12T17:30:22+00:00"
     },
     {
-     "title": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
-     "desc": "La plus haute juridiction administrative a examiné, vendredi 11 décembre, des recours déposés par l’UNSA-Fonction publique contre une réforme actée en 2025 par le gouvernement de François Bayrou. Le rapporteur public a…",
-     "link": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
+     "title": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
+     "desc": "L’économiste Jamal Bouoiyour évoque, dans une tribune au « Monde », le paradoxe qui entoure le bitcoin. Il explique que cette monnaie, qui était censée s’affranchir de toute autorité, est finalement contrainte, pour…",
+     "link": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html",
      "source": "Le Monde",
-     "date": "2026-12-11T18:43:32+00:00"
+     "date": "2026-12-12T17:30:13+00:00"
     },
     {
-     "title": "Le nombre d'allocataires des minima sociaux a nettement augmenté en France en 2025, dont une hausse de 10,9% des bénéficiaires de l'allocation de solidarité spécifique",
-     "desc": "Au total, 34,8 milliards d'euros ont été versés en 2025 au titre des minima sociaux, soit 1,2% du produit intérieur brut (PIB).",
-     "link": "https://www.franceinfo.fr/economie/le-nombre-d-allocataires-des-minima-sociaux-a-nettement-augmente-en-france-en-2025-dont-une-hausse-de-10-9-des-beneficiaires-de-l-allocation-de-solidarite-specifique_8325726.html#xtor=RSS-3-%5Beconomie%5D",
-     "source": "franceinfo",
-     "date": "2026-12-11T18:15:14+00:00"
-    },
-    {
-     "title": "\"On ne peut pas rêver mieux\" : dans les Pyrénées-Orientales, un restaurant fait carton plein avec un menu à 10 euros",
-     "desc": "Dans les Pyrénées-Orientales, un couple de restaurateurs propose tous les mardis midi un menu à 10 euros, une façon de permettre à tous de s'offrir un petit plaisir. Lancée il y a un mois, l'opération est un grand…",
-     "link": "https://www.franceinfo.fr/economie/emploi/metiers/restauration-hotellerie-sports-loisirs/on-ne-peut-pas-rever-mieux-dans-les-pyrenees-orientales-un-restaurant-fait-carton-plein-avec-un-menu-a-10-euros_8325414.html#xtor=RSS-3-%5Beconomie%5D",
-     "source": "franceinfo",
-     "date": "2026-12-11T17:14:35+00:00"
-    },
-    {
-     "title": "Vincent Bolloré et Alpha Condé comparaîtront le 22 mars, en Guinée, pour corruption autour du port de Conakry",
-     "desc": "Le parquet de la Cour de répression des infractions économiques et financières, juridiction anticorruption guinéenne, voit un lien entre le « soutien financier et matériel » du milliardaire français à l’ex-président…",
-     "link": "https://www.lemonde.fr/afrique/article/2026/12/11/vincent-bollore-et-alpha-conde-comparaitront-le-22-mars-en-guinee-pour-corruption-autour-du-port-de-conakry_6820735_3212.html",
+     "title": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
+     "desc": "Le président Lula cherche à diversifier les sources de financement de son pays, alors que Washington multiplie les moyens de pression sur ses partenaires entretenant de liens avec la Chine.",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html",
      "source": "Le Monde",
-     "date": "2026-12-11T16:53:59+00:00"
+     "date": "2026-12-12T16:30:07+00:00"
     },
     {
-     "title": "Nérac, la cité du Lot-et-Garonne encore habitée par l'âme d'Henri IV",
-     "desc": "Le \"13 Heures en week-end\" vous emmène à Nérac, dans le Lot-et-Garonne, une cité médiévale, fief de plusieurs grands personnages qui ont façonné la France, et notamment Henri IV, qui y a élu domicile.",
-     "link": "https://www.franceinfo.fr/culture/patrimoine/nerac-la-cite-du-lot-et-garonne-encore-animee-par-l-ame-d-henri-iv_8325564.html#xtor=RSS-3-%5Beconomie%5D",
+     "title": "Le Code du travail est-il un boulet pour les entreprises ?",
+     "desc": "David Lisnard, candidat Nouvelle Énergie à l’élection présidentielle, pointe souvent le Code du travail. Selon lui, il pèse sur les entreprises et sur l’innovation. La France est-elle vraiment la championne du monde des…",
+     "link": "https://www.franceinfo.fr/vrai-ou-fake/le-code-du-travail-est-il-un-boulet-pour-les-entreprises_8326794.html#xtor=RSS-3-%5Beconomie%5D",
      "source": "franceinfo",
-     "date": "2026-12-11T16:50:52+00:00"
+     "date": "2026-12-12T16:19:08+00:00"
     },
     {
-     "title": "A l’ESAT Bastille, des travailleurs handicapés mènent leur première grève : « On fait 35 heures mais on dépend des allocations »",
-     "desc": "Le droit de grève n’existe que depuis 2024 dans les établissements et services d’accompagnement par le travail, dont les 125 000 travailleurs gagnent moins que le smic.",
-     "link": "https://www.lemonde.fr/societe/article/2026/12/11/a-l-esat-bastille-des-travailleurs-handicapes-menent-leur-premiere-greve-on-fait-35-heures-mais-on-depend-des-allocations_6820733_3224.html",
+     "title": "Prix de l'immobilier élevés : quels leviers pour acheter moins cher ?",
+     "desc": "Dans un contexte de ralentissement de l'activité et de hausse des taux d'intérêt, quelles sont les pistes pour réduire les coûts ?",
+     "link": "https://www.franceinfo.fr/replay-radio/info-immobilier/prix-de-l-immobilier-eleves-quels-leviers-pour-acheter-moins-cher_8303991.html#xtor=RSS-3-%5Beconomie%5D",
+     "source": "franceinfo",
+     "date": "2026-12-12T16:00:03+00:00"
+    },
+    {
+     "title": "EuroMillions : que feriez-vous avec 157 millions d'euros ?",
+     "desc": "157 millions d’euros ont été remportés, vendredi 11 décembre, par un joueur qui a validé sa grille d’EuroMillions en France. Les équipes de France Télévisions n’ont pas résisté à l’envie de bâtir des châteaux en Espagne…",
+     "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/euromillions-que-feriez-vous-avec-157-millions-d-euros_8326698.html#xtor=RSS-3-%5Beconomie%5D",
+     "source": "franceinfo",
+     "date": "2026-12-12T15:39:26+00:00"
+    },
+    {
+     "title": "Les réformes du DPE auront permis de faire sortir 1,15 million de logements de la catégorie des passoires thermiques d'ici 2027",
+     "desc": "Ces changements de législation ont surtout concerné les logements du parc locatif privé, où les appartements de petite taille et chauffés à l'électrique sont plus fréquents. Ainsi, le nombre de passoires parmi les…",
+     "link": "https://www.franceinfo.fr/economie/immobilier/reforme-du-logement/les-reformes-du-dpe-auront-permis-de-faire-sortir-1-15-million-de-logements-de-la-categorie-passoires-thermiques-d-ici-2027_8326707.html#xtor=RSS-3-%5Beconomie%5D",
+     "source": "franceinfo",
+     "date": "2026-12-12T15:16:13+00:00"
+    },
+    {
+     "title": "\"Chaque caractère est remplacé par un code aléatoire caché\" : cette nouvelle police d'écriture \"incompréhensible\" pour l'IA est-elle vraiment efficace ?",
+     "desc": "Cette nouvelle police vise à empêcher les robots d'intelligence artificielle de collecter des textes publiés sur le web sans consentement de l'auteur. Une fonctionnalité qui entend ouvrir le débat sur la protection des…",
+     "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/chaque-caractere-est-remplace-par-un-code-aleatoire-cache-cette-nouvelle-police-d-ecriture-incomprehensible-pour-l-ia-est-elle-vraiment-efficace_8324928.html#xtor=RSS-3-%5Beconomie%5D",
+     "source": "franceinfo",
+     "date": "2026-12-12T15:15:22+00:00"
+    },
+    {
+     "title": "Nouvelle passe d’armes entre la préfectorale et LFI : le préfet des Hauts-de-Seine dépose plainte contre le député Thomas Portes",
+     "desc": "Alexandre Brugère dénonce les propos tenus à son encontre par l’élu « insoumis » de Seine-Saint-Denis après sa décision d’interdire une conférence du militant antifasciste Raphaël Arnault.",
+     "link": "https://www.lemonde.fr/politique/article/2026/12/12/nouvelle-passe-d-armes-entre-la-prefectorale-et-lfi-le-prefet-des-hauts-de-seine-depose-plainte-contre-le-depute-thomas-portes_6821176_823448.html",
      "source": "Le Monde",
-     "date": "2026-12-11T16:32:52+00:00"
+     "date": "2026-12-12T14:35:29+00:00"
     },
     {
-     "title": "Quel est le calendrier budgétaire, avec de nouvelles motions de censure débattues la semaine prochaine ?",
-     "desc": "L'examen du budget de la Sécurité sociale et de celui de l'Etat va se poursuivre à l'Assemblée nationale dès lundi. Le gouvernement devrait à nouveau recourir à plusieurs reprises à l'article 49.3 de la Constitution.",
-     "link": "https://www.franceinfo.fr/economie/budget/quel-est-le-calendrier-budgetaire-avec-de-nouvelles-motions-de-censure-debattues-la-semaine-prochaine_8324955.html#xtor=RSS-3-%5Beconomie%5D",
+     "title": "VIDEO. Espagne : quand les vacances des retraités, subventionnées par l'État, soutiennent le tourisme espagnol",
+     "desc": "Chaque année, des centaines de milliers de retraités espagnols profitent de séjours subventionnés grâce au programme Imserso. Lancée il y a 40 ans sur l'île de Majorque, cette initiative permet aux seniors de partir en…",
+     "link": "https://www.franceinfo.fr/replay-magazine/france-2/nous-les-europeens/video-espagne-quand-les-vacances-des-retraites-subventionnees-par-l-etat-soutiennent-le-tourisme-espagnol_8324964.html#xtor=RSS-3-%5Beconomie%5D",
      "source": "franceinfo",
-     "date": "2026-12-11T16:21:45+00:00"
+     "date": "2026-12-12T14:13:25+00:00"
     },
     {
-     "title": "Sébastien Lecornu déclenche le 49.3 sur la partie \"recettes\" du projet de loi de finances, la gauche dépose deux motions de censure en réaction",
-     "desc": "Le Rassemblement national a de son côté annoncé qu'il ne déposerait pas de motion de censure et ne devrait vraisemblablement pas voter celles de la gauche.",
-     "link": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-partie-recettes-du-projet-de-loi-de-finances-la-gauche-depose-deux-motions-de-censure-en-reaction_8325534.html#xtor=RSS-3-%5Beconomie%5D",
-     "source": "franceinfo",
-     "date": "2026-12-11T16:18:19+00:00"
-    },
-    {
-     "title": "\"L'idée est de faire contribuer tous les usagers de la route à l'entretien de notre réseau\" : en Belgique, rouler deviendra bientôt payant",
-     "desc": "En Belgique, une vignette automobile va voir le jour, comme c'était le cas en France il y a plus de 25 ans. Elle pourra coûter de 9 euros par jour à 125 euros par an. Les commerçants craignent une baisse de la…",
-     "link": "https://www.franceinfo.fr/monde/europe/belgique/l-idee-est-de-faire-contribuer-tous-les-usagers-de-la-route-a-l-entretien-de-notre-reseau-en-belgique-rouler-deviendra-bientot-payant_8325345.html#xtor=RSS-3-%5Beconomie%5D",
-     "source": "franceinfo",
-     "date": "2026-12-11T15:50:54+00:00"
-    },
-    {
-     "title": "L’Europe cible l’épargne des ménages, mais peine à les protéger davantage",
-     "desc": "Bercy a annoncé le lancement du label Finance Europe pour le 1ᵉʳ janvier 2027, qui doit identifier les produits financiers soutenant les entreprises européennes. Le rejet récent d’un projet de réglementation en matière…",
-     "link": "https://www.lemonde.fr/economie/article/2026/12/11/l-europe-cible-l-epargne-des-menages-mais-peine-a-les-proteger-davantage_6820720_3234.html",
+     "title": "En France, la difficile course aux petits réacteurs nucléaires",
+     "desc": "Parallèlement à de plus grands chantiers, l’exécutif mise sur des réacteurs nucléaires de moindre puissance. Principalement destinés à la production de chaleur, cinq projets se détachent, mais doivent encore surmonter…",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
      "source": "Le Monde",
-     "date": "2026-12-11T15:30:01+00:00"
+     "date": "2026-12-12T13:00:20+00:00"
     }
    ]
   },
@@ -179,81 +179,81 @@
    "title": "Monde",
    "items": [
     {
-     "title": "Budget de l’UE : Emmanuel Macron confirme qu’il participera aux négociations en janvier au plus tard",
-     "desc": "Les 27 dirigeants européens mènent des tractations budgétaires difficiles, avec dans toutes les têtes la possible victoire de l’extrême droite en France au printemps prochain.",
-     "link": "https://www.lemonde.fr/international/article/2026/12/11/budget-de-l-ue-emmanuel-macron-confirme-qu-il-participera-aux-negociations-en-janvier-au-plus-tard_6820770_3210.html",
+     "title": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt",
+     "desc": "Ulrich Siegmund a pris la tête de la région allemande mardi, après avoir remporté les élections avec l'AfD en septembre.",
+     "link": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html#xtor=RSS-3-%5Bmonde%5D",
+     "source": "franceinfo",
+     "date": "2026-12-12T18:06:31+00:00"
+    },
+    {
+     "title": "En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt",
+     "desc": "Pendant sa campagne, Ulrich Siegmund, élu mardi élu à la tête du Land, a promis de multiplier les expulsions d’étrangers, d’instaurer des « patrouilles citoyennes » en plus de la police, de réduire la place du passé…",
+     "link": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-11T19:15:25+00:00"
+     "date": "2026-12-12T18:02:21+00:00"
     },
     {
-     "title": "Des frappes russes sur des transports publics font 25 morts en Ukraine",
-     "desc": "En quelques heures, Zaporijia et Kiev ont été touchées, vendredi 11 décembre. Le bilan est lourd après plusieurs opérations russes, avec près de 30 morts. Les frappes ont ciblé des civils et de hauts dignitaires…",
-     "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-sur-des-transports-publics-font-25-morts-en-ukraine_8325831.html#xtor=RSS-3-%5Bmonde%5D",
-     "source": "franceinfo",
-     "date": "2026-12-11T19:11:36+00:00"
-    },
-    {
-     "title": "Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun",
-     "desc": "L’équipe de France féminine de football, qui ne parvient pas à dépasser les quarts de finale depuis plusieurs éditions, a été fixée sur son sort, vendredi 11 décembre, à Rio de Janeiro. Elles seront les favorites du…",
-     "link": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html",
+     "title": "Au Paraguay, Miguel Vázquez, le banquier détonnant de Ueno Bank, à l’origine d’un scandale politique",
+     "desc": "Federico Miguel Vázquez, 36 ans, fondateur de Ueno Bank, la banque au cœur du scandale qui a entraîné la destitution du président Santiago Peña, n’avait rien d’un banquier classique.",
+     "link": "https://www.lemonde.fr/international/article/2026/12/12/au-paraguay-miguel-vazquez-le-banquier-detonnant-de-ueno-bank-a-l-origine-d-un-scandale-politique_6821193_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-11T19:10:13+00:00"
+     "date": "2026-12-12T17:47:10+00:00"
     },
     {
-     "title": "La Russie propose deux périodes de cessez-le-feu en Ukraine pour les fêtes de fin d'année, et un important échange de prisonniers",
-     "desc": "Le président américain Donald Trump a assuré que Vladimir Poutine avait accepté une trêve le 31 décembre et le 1er janvier, et une autre les 6 et 7 janvier, dates du Noël orthodoxe. Une autre trêve autour du 25 décembre…",
-     "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-%5Bmonde%5D",
-     "source": "franceinfo",
-     "date": "2026-12-11T19:08:56+00:00"
-    },
-    {
-     "title": "\"Nous devons encore économiser 20% d'énergie pour traverser la période hivernale\" : en Iran, la crise de l'énergie s'aggrave",
-     "desc": "La crise de l'énergie s'aggrave en Iran. Malgré ses importantes ressources énergétiques, le pays connaît depuis longtemps des pénuries de gaz naturel. A Téhéran, le courant est coupé localement pendant deux heures…",
-     "link": "https://www.franceinfo.fr/monde/iran/nous-devons-encore-economiser-20-d-energie-pour-traverser-la-periode-hivernale-en-iran-la-crise-de-l-energie-s-aggrave_8325600.html#xtor=RSS-3-%5Bmonde%5D",
-     "source": "franceinfo",
-     "date": "2026-12-11T18:20:38+00:00"
-    },
-    {
-     "title": "Avec « Que sait-on des migrations ? », un collectif de chercheurs entend rappeler les faits dans le débat sur l’immigration",
-     "desc": "Au cœur d’incessants débats, particulièrement à l’approche de l’élection présidentielle de 2027, l’immigration est l’objet de nombreuses idées reçues déconstruites par 53 chercheurs qui s’appuient sur les sciences…",
-     "link": "https://www.lemonde.fr/idees/article/2026/12/11/avec-que-sait-on-des-migrations-un-collectif-de-chercheurs-entend-rappeler-les-faits-dans-le-debat-sur-l-immigration_6820757_3232.html",
+     "title": "Entre le Maroc et l’Espagne, une inquiétante hostilité",
+     "desc": "Quatre mois après la venue, depuis le territoire marocain, de 72 000 migrants dans l’enclave espagnole de Ceuta, une crise s’est installée entre les deux pays, qui se regardent désormais avec méfiance.",
+     "link": "https://www.lemonde.fr/international/article/2026/12/12/entre-le-maroc-et-l-espagne-une-inquietante-hostilite_6821189_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-11T18:00:14+00:00"
+     "date": "2026-12-12T16:47:57+00:00"
     },
     {
-     "title": "« A Lisbonne, les nouvelles générations consacrent 80 % de leurs revenus à la location » : le Portugal englué dans la crise du logement",
-     "desc": "Le pays, où les prix de l’immobilier ont connu une hausse de 180 % entre 2015 et 2025, est l’un des Etats européens les plus durement frappés par la pénurie d’habitations abordables. Une loi favorisant les…",
-     "link": "https://www.lemonde.fr/international/article/2026/12/11/a-lisbonne-les-nouvelles-generations-consacrent-80-de-leurs-revenus-a-la-location-le-portugal-englue-dans-la-crise-du-logement_6820756_3210.html",
+     "title": "Serbie : les images des violentes explosions qui ont fait 11 morts et plus de 1 600 blessés",
+     "desc": "Ces déflagrations sont survenues dans la nuit du vendredi 11 au samedi 12 décembre dans une usine d’explosifs près de Belgrade. Les autorités n’excluent pas « la possibilité d’un sabotage ».",
+     "link": "https://www.lemonde.fr/international/video/2026/12/12/serbie-les-images-des-violentes-explosions-qui-ont-fait-11-morts-et-plus-de-1-600-blesses_6821186_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-11T18:00:11+00:00"
+     "date": "2026-12-12T16:27:17+00:00"
     },
     {
-     "title": "Face à la Chine, l’Europe peine à faire entendre ses doléances, malgré ses efforts diplomatiques",
-     "desc": "En une semaine, le premier ministre polonais, Donald Tusk, et les chefs de la diplomatie allemand et français se sont rendus à Pékin pour plaider la cause européenne au sujet de la menace russe et de la pression des…",
-     "link": "https://www.lemonde.fr/international/article/2026/12/11/face-a-la-chine-l-europe-peine-a-faire-entendre-ses-doleances-malgre-ses-efforts-diplomatiques_6820753_3210.html",
+     "title": "\"Sans école, sans travail, la jeunesse se soulève\" : en Turquie, des milliers de personnes manifestent contre la pauvreté et pour la démocratie",
+     "desc": "Ces derniers mois, le gouvernement a intensifié sa répression contre les médias et les associations LGBT, alors qu'il fait l'objet de critiques concernant l'inflation.",
+     "link": "https://www.franceinfo.fr/monde/turquie/sans-ecole-sans-travail-la-jeunesse-se-souleve-en-turquie-des-milliers-de-personnes-manifestent-contre-la-pauvrete-et-pour-la-democratie_8326821.html#xtor=RSS-3-%5Bmonde%5D",
+     "source": "franceinfo",
+     "date": "2026-12-12T16:22:47+00:00"
+    },
+    {
+     "title": "Réarmement de la France, défense européenne, doctrine de la dissuasion avancée... Le bilan militaire des années Macron",
+     "desc": "À quelques mois de la fin de son quinquennat, Emmanuel Macron était à l'Ecole de guerre, à Paris, jeudi, pour exposer sa vision de la défense française pour les dix prochaines années.",
+     "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/rearmement-de-la-france-defense-europeenne-doctrine-de-la-dissuasion-avancee-le-bilan-militaire-des-annees-macron_8303958.html#xtor=RSS-3-%5Bmonde%5D",
+     "source": "franceinfo",
+     "date": "2026-12-12T16:20:02+00:00"
+    },
+    {
+     "title": "EN DIRECT, guerre en Ukraine : 27 morts à Zaporijia ; possible trêve de Noël... Les dernières informations",
+     "desc": "A Zaporijia, le bilan s’est alourdi samedi avec 27 personnes tuées, dont un enfant, après le bombardement d’un car et d’un minibus. Le service d’Etat pour les situations d’urgence fait, en outre, état de 50 blessés,…",
+     "link": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-27-morts-a-zaporijia-possible-treve-de-noel-les-dernieres-informations_6818765_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-11T17:55:42+00:00"
+     "date": "2026-12-12T15:15:41+00:00"
     },
     {
-     "title": "Kiev, la peur au quotidien",
-     "desc": "Kiev, sous les bombes russes. Les sirènes retentissent jusqu’à dix fois par jour. À chaque alerte, il faut mettre les enfants à l’abri et trouver les mots pour les rassurer. Les plus jeunes n’ont connu que la guerre.",
-     "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-la-peur-au-quotidien_8325411.html#xtor=RSS-3-%5Bmonde%5D",
+     "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
+     "desc": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
+     "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-%5Bmonde%5D",
      "source": "franceinfo",
-     "date": "2026-12-11T17:00:02+00:00"
+     "date": "2026-12-12T14:45:19+00:00"
     },
     {
-     "title": "Quelles sont les mesures prioritaires de Gadi Eisenkot, le nouveau Premier ministre israélien ?",
-     "desc": "Successeur de Benyamin Nétanyahou à la tête du gouvernement israélien après les élections législatives, Gadi Eisenkot marque déjà une rupture avec son prédécesseur en durcissant le ton face aux exactions des colons les…",
-     "link": "https://www.franceinfo.fr/monde/israel/quelles-sont-les-mesures-prioritaires-de-gadi-eisenkot-le-nouveau-premier-ministre-israelien_8325477.html#xtor=RSS-3-%5Bmonde%5D",
+     "title": "Maisons éventrées, secours et hôpitaux débordés, élan de solidarité internationale... La Serbie sous le choc après l'explosion près de Belgrade",
+     "desc": "Au moins onze personnes sont mortes et plus de 1 600 ont été blessées après la violente déflagration survenue dans la nuit de vendredi à samedi dans une localité près de Belgrade, selon un nouveau bilan provisoire des…",
+     "link": "https://www.franceinfo.fr/monde/europe/maisons-eventrees-secours-et-hopitaux-debordes-elan-de-solidarite-internationale-la-serbie-sous-le-choc-apres-l-explosion-pres-de-belgrade_8326695.html#xtor=RSS-3-%5Bmonde%5D",
      "source": "franceinfo",
-     "date": "2026-12-11T16:50:07+00:00"
+     "date": "2026-12-12T14:16:14+00:00"
     },
     {
-     "title": "Les pays de l'UE adoptent de nouvelles sanctions contre la Russie, qui ciblent notamment les athlètes russes",
-     "desc": "Les pays européens imposent aussi des restrictions à la participation de la Russie à des événements sportifs et culturels. Ils ont aussi prorogé toutes leurs sanctions économiques contre Moscou de 36 mois.",
-     "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/les-pays-de-l-ue-ciblent-les-athletes-russes-dans-de-nouvelles-sanctions_8325567.html#xtor=RSS-3-%5Bmonde%5D",
+     "title": "VIDEO. Espagne : quand les vacances des retraités, subventionnées par l'État, soutiennent le tourisme espagnol",
+     "desc": "Chaque année, des centaines de milliers de retraités espagnols profitent de séjours subventionnés grâce au programme Imserso. Lancée il y a 40 ans sur l'île de Majorque, cette initiative permet aux seniors de partir en…",
+     "link": "https://www.franceinfo.fr/replay-magazine/france-2/nous-les-europeens/video-espagne-quand-les-vacances-des-retraites-subventionnees-par-l-etat-soutiennent-le-tourisme-espagnol_8324964.html#xtor=RSS-3-%5Bmonde%5D",
      "source": "franceinfo",
-     "date": "2026-12-11T16:35:03+00:00"
+     "date": "2026-12-12T14:13:25+00:00"
     }
    ]
   },
@@ -262,46 +262,46 @@
    "title": "Sport",
    "items": [
     {
-     "title": "L'ancien capitaine de l'équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans",
-     "desc": "Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d'une riche carrière.",
-     "link": "https://www.franceinfo.fr/sports/foot/l-ancien-capitaine-de-l-equipe-de-france-de-football-hugo-lloris-annonce-sa-retraite-a-39-ans_8325819.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "VIDEO. Montpellier manque le hold-up en Champions Cup, Toulouse seul club français vainqueur samedi",
+     "desc": "Un sur trois pour les clubs français samedi en Champions Cup, avec les revers de Montpellier et de Clermont et le succès du Stade Toulousain en Afrique du Sud.",
+     "link": "https://www.franceinfo.fr/sports/rugby/champions-cup/video-montpellier-manque-le-hold-up-en-champions-cup-toulouse-seul-club-francais-vainqueur-samedi_8326833.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-11T19:06:36+00:00"
+     "date": "2026-12-12T17:25:56+00:00"
     },
     {
-     "title": "Leçon de fléchettes avec le numéro 1 français : Thibault Tricole",
-     "desc": "À l’occasion des Mondiaux de fléchettes, Thibault Tricole, numéro 1 français, nous a livré une petite leçon pour apprendre à jouer comme un pro… ou presque !",
-     "link": "https://www.franceinfo.fr/sports/lecon-de-flechettes-avec-le-numero-1-francais-thibault-tricole_8325453.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Sanctionné de deux cartons jaunes contre Dunkerque en Ligue 2, le joueur de Laval Sidi Bane n'a pas été expulsé",
+     "desc": "Le défenseur lavallois avait pourtant bien été sanctionné à deux reprises par l'arbitre, mais ce dernier a oublié de lui montrer le carton rouge vendredi.",
+     "link": "https://www.franceinfo.fr/sports/foot/ligue-2/sanctionne-de-deux-cartons-jaunes-contre-dunkerque-en-ligue-2-le-joueur-de-laval-sidi-bane-n-a-pas-ete-expulse_8326779.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-11T19:00:02+00:00"
+     "date": "2026-12-12T15:15:18+00:00"
     },
     {
-     "title": "L’équipe de France hérite de l'Islande, la Jamaïque et le Cameroun lors de la Coupe du monde féminine 2027",
-     "desc": "Le tirage au sort a réservé un programme clément aux Bleues pour la compétition planétaire du 24 juin au 25 juillet 2027 au Brésil.",
-     "link": "https://www.franceinfo.fr/sports/foot/equipe-de-france/l-equipe-de-france-herite-de-l-islande-la-jamaique-et-le-cameroun-lors-de-la-coupe-du-monde-feminine-2027_8325594.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Eric Perrot déclassé du podium et quatrième de la poursuite au Grand Bornand en Coupe du monde de biathlon",
+     "desc": "Le Français s'était employé en fin de course pour aller chercher son quatrième podium cette saison, devant les supporters tricolores, avant d'être sanctionné par l'IBU.",
+     "link": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/eric-perrot-troisieme-de-la-poursuite-au-grand-bornand-en-coupe-du-monde-de-biathlon_8326713.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-11T17:42:55+00:00"
+     "date": "2026-12-12T14:23:48+00:00"
     },
     {
-     "title": "Les pays de l'UE adoptent de nouvelles sanctions contre la Russie, qui ciblent notamment les athlètes russes",
-     "desc": "Les pays européens imposent aussi des restrictions à la participation de la Russie à des événements sportifs et culturels. Ils ont aussi prorogé toutes leurs sanctions économiques contre Moscou de 36 mois.",
-     "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/les-pays-de-l-ue-ciblent-les-athletes-russes-dans-de-nouvelles-sanctions_8325567.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Océane Michelon troisième de la poursuite au Grand Bornand, premier podium tricolore de l'étape à domicile en Coupe du monde de biathlon",
+     "desc": "La Française a signé un 20/20 parfait au tir pour se hisser sur le podium, samedi, au Grand Bornand.",
+     "link": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/oceane-michelon-troisieme-de-la-poursuite-au-grand-bornand-premier-podium-tricolore-de-l-etape-a-domicile-en-coupe-du-monde_8326542.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-11T16:35:03+00:00"
+     "date": "2026-12-12T11:51:54+00:00"
     },
     {
-     "title": "PODCAST. Réflexion sur la violence, des jouets remplis d’IA et nouveaux records de Léon Marchand",
-     "desc": "Philosopher sur la violence pour mieux la comprendre, des jouets avec IA mais pas sans problème et Léon Marchand en pleine forme : c'est le menu du nouvel épisode de Salut l'info !, le podcast d'actualités des 7-11 ans.",
-     "link": "https://www.franceinfo.fr/replay-radio/salut-l-info/podcast-reflexion-sur-la-violence-des-jouets-remplis-d-ia-et-nouveaux-records-de-leon-marchand_8315421.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Anthony Joshua bat Tyson Fury aux points par décision majoritaire et remporte la ceinture WBA des poids lourds",
+     "desc": "Anthony Joshua est sorti vainqueur de \"la Bataille d'Angleterre\", dans la nuit de vendredi à samedi, à Cardiff.",
+     "link": "https://www.franceinfo.fr/sports/boxe/anthony-joshua-bat-tyson-fury-aux-points-par-decision-majoritaire-et-remporte-la-ceinture-wba-des-poids-lourds_8326374.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-11T15:01:51+00:00"
+     "date": "2026-12-12T08:18:52+00:00"
     },
     {
-     "title": "Intouchables, Laurence Fournier Beaudry et Guillaume Cizeron triomphent en finale du Grand Prix ISU",
-     "desc": "Le duo français a tenu son rang avec la manière, vendredi, à Chongqing.",
-     "link": "https://www.franceinfo.fr/sports/sports-d-hiver/patinage-artistique/intouchables-laurence-fournier-beaudry-et-guillaume-cizeron-triomphent-en-finale-du-grand-prix-isu_8325249.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Les San Antonio Spurs, emmenés par Victor Wembanyama, échouent de nouveau en finale de la NBA Cup, face aux Boston Celtics",
+     "desc": "\"C'était comme si on jouait à tour de rôle, surtout en première mi-temps (...). En toute honnêteté, on s'est un peu éloignés de notre niveau habituel\", a déclaré le pivot tricolore après le match.",
+     "link": "https://www.franceinfo.fr/sports/basket/nba/les-san-antonio-spurs-emmenes-par-victor-wembanyama-echouent-de-nouveau-en-finale-de-la-nba-cup-face-aux-boston-celtics_8326335.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-11T14:51:43+00:00"
+     "date": "2026-12-12T06:48:23+00:00"
     }
    ]
   }
