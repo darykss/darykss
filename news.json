@@ -1,93 +1,93 @@
 {
- "generatedAt": "2026-12-12T18:08:18.697754+00:00",
+ "generatedAt": "2026-12-13T17:36:36.550240+00:00",
  "sections": [
   {
    "id": "une",
    "title": "À la une",
    "items": [
     {
-     "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
-     "desc": "Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi.",
-     "link": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+     "title": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting de campagne à Lyon",
+     "desc": "Le candidat de droite conservateur s'est exprimé devant des sympathisants enthousiastes à l'idée qu'il puisse être au second tour de la présidentielle.",
+     "link": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-12T17:38:52+00:00"
+     "date": "2026-12-13T17:07:46+00:00"
     },
     {
-     "title": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
-     "desc": "Ce nouvel incident survient dans un contexte délicat pour les systèmes informatiques du ministère de Bercy.",
-     "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html#xtor=RSS-3-[lestitres]",
+     "title": "« Mon émotion était brute et incontrôlable. J’étais tellement heureuse pour elle » : quand le bonheur de nos proches nous fait pleurer de joie",
+     "desc": "« Nos émotions : la joie ». Une réussite à un examen, l’arrivée d’un enfant, un nouvel amour… cette bonne nouvelle qui concerne un proche, certains la vivent si intensément que les larmes leur montent aux yeux. Une joie…",
+     "link": "https://www.lemonde.fr/intimites/article/2026/12/13/mon-emotion-etait-brute-et-incontrolable-j-etais-tellement-heureuse-pour-elle-quand-le-bonheur-de-nos-proches-nous-fait-pleurer-de-joie_6821401_6190330.html",
+     "source": "Le Monde",
+     "date": "2026-12-13T17:00:15+00:00"
+    },
+    {
+     "title": "Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture",
+     "desc": "Environ 500 personnes se sont rassemblées dimanche à Nîmes pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre. La manifestation s'est tenue malgré son interdiction par la préfecture…",
+     "link": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-12T17:31:43+00:00"
+     "date": "2026-12-13T16:55:58+00:00"
     },
     {
-     "title": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
-     "desc": "Réunis samedi à Paris, les lycéens affichent leur détermination, malgré les annonces du gouvernement et à l'approche des épreuves du baccalauréat. Plusieurs nouvelles journées de mobilisation sont déjà prévues.",
-     "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html#xtor=RSS-3-[lestitres]",
+     "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+     "desc": "La star hollywoodienne était aussi connue pour son rôle dans la série \"L'homme qui tombe à pic\", adapté au cinéma en 2024 avec Ryan Gosling.",
+     "link": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-12T17:17:30+00:00"
+     "date": "2026-12-13T16:36:24+00:00"
     },
     {
-     "title": "Les 12 meilleurs livres de sciences à offrir pour Noël 2026",
-     "desc": "Du ciel aux abysses, en passant par l’Egypte antique, l’ornithologie ou les sciences naturelles, notre sélection d’ouvrages à déposer sous le sapin.",
-     "link": "https://www.lemonde.fr/sciences/article/2026/12/12/les-12-meilleurs-livres-de-sciences-a-offrir-pour-noel-2026_6821190_1650684.html",
-     "source": "Le Monde",
-     "date": "2026-12-12T17:00:10+00:00"
-    },
-    {
-     "title": "Invitations à des meetings, participation à des émissions, échanges avec les équipes de campagne… Comment les partis politiques cherchent à séduire les influenceurs",
-     "desc": "À quelques mois de la présidentielle de 2027, les partis politiques courtisent les influenceurs pour toucher de nouveaux électeurs. Jusqu'où peuvent-ils aller dans leurs relations avec ces créateurs de contenus ?",
-     "link": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html#xtor=RSS-3-[lestitres]",
+     "title": "Un Français arrêté en Colombie, soupçonné de coordonner des expéditions de cocaïne vers la Martinique et l'Europe",
+     "desc": "Bamady Diaby a été arrêté au lendemain de l'émission par Interpol d'une notice rouge à son encontre, a annoncé le président colombien.",
+     "link": "https://www.franceinfo.fr/sante/drogue-addictions/cocaine/un-francais-arrete-en-colombie-soupconne-de-coordonner-des-expeditions-de-cocaine-vers-la-martinique-et-l-europe_8327850.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-12T15:43:40+00:00"
+     "date": "2026-12-13T16:08:34+00:00"
     },
     {
-     "title": "Quatre déserteurs russes racontent l’horreur de la guerre de Poutine : « Plus d’une centaine de soldats sont morts dans mes bras »",
-     "desc": "Réfugiés en France après avoir fui le front ukrainien, quatre soldats russes ont accepté que le photographe russe Sergei Stroitelev, lui-même exilé en Europe, capture la réalité de leur nouvelle vie. Ils se sont confiés…",
-     "link": "https://www.lemonde.fr/international/article/2026/12/12/quatre-deserteurs-russes-racontent-l-horreur-de-la-guerre-de-poutine-plus-d-une-centaine-de-soldats-sont-morts-dans-mes-bras_6821180_3210.html",
-     "source": "Le Monde",
-     "date": "2026-12-12T15:00:20+00:00"
-    },
-    {
-     "title": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
-     "desc": "L’économiste Nicolas Dufrêne estime, dans une tribune au « Monde », que, à l’image de la bulle spéculative sur les tulipes hollandaises en 1637, celle du bitcoin a éclaté, car la plus-value économique et sociale de la…",
-     "link": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html",
-     "source": "Le Monde",
-     "date": "2026-12-12T15:00:09+00:00"
-    },
-    {
-     "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
-     "desc": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
-     "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]",
+     "title": "Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris",
+     "desc": "La composition du Collège des cardinaux est suivie avec attention car elle constitue l'un des principaux leviers d'influence d'un pontificat et offre des indications sur les équilibres futurs de l'Église catholique et…",
+     "link": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-12T14:45:19+00:00"
+     "date": "2026-12-13T15:17:24+00:00"
     },
     {
-     "title": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie",
-     "desc": "Une « énorme explosion », suivie d’une « série de détonations extrêmement puissantes », a fait au moins 11 morts et plus de 1 600 blessés dans une usine d’explosifs. La Serbie a décrété un deuil national de trois jours.",
-     "link": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
-     "source": "Le Monde",
-     "date": "2026-12-12T14:33:28+00:00"
-    },
-    {
-     "title": "Belgique : le premier ministre conservateur, Bart De Wever, démissionne, sur fond de crise budgétaire",
-     "desc": "Face aux divergences profondes sur l’équilibre entre recettes et dépenses, le dirigeant flamand avait présenté une première fois sa démission au roi Philippe début novembre. Mais le souverain l’avait refusée.",
-     "link": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html",
-     "source": "Le Monde",
-     "date": "2026-12-12T14:10:31+00:00"
-    },
-    {
-     "title": "Jean-Luc Mélenchon, aux Antilles pour mobiliser en vue de la présidentielle, souhaite bonne chance à Emmanuel Macron \"pour sa tournée d'excuses\"",
-     "desc": "Arrivé à Fort-de-France samedi, le candidat insoumis entend notamment convaincre les abstentionnistes, dans des territoires où le sentiment d'être délaissé par l'État est fort.",
-     "link": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-aux-antilles-pour-mobiliser-en-vue-de-la-presidentielle-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses_8326326.html#xtor=RSS-3-[lestitres]",
+     "title": "\"La souffrance humaine n'est pas une arme\" : en Israël, le nouveau chef de la diplomatie promet de changer d'approche",
+     "desc": "Pour regagner la confiance de ses partenaires occidentaux et améliorer son image, Israël doit, selon Yaïr Lapid, se montrer davantage à l'écoute de leurs préoccupations et ne pas assimiler toute critique à de…",
+     "link": "https://www.franceinfo.fr/monde/israel/la-souffrance-humaine-n-est-pas-une-arme-en-israel-le-nouveau-chef-de-la-diplomatie-promet-de-changer-d-approche_8327712.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
-     "date": "2026-12-12T07:19:08+00:00"
+     "date": "2026-12-13T14:11:23+00:00"
     },
     {
-     "title": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
-     "desc": "En quelques années seulement, l’intelligence artificielle s’est immiscée dans toutes nos projections, des plus intimes aux plus structurelles. Une révolution imposée par les milliardaires de la tech à leur profit, en…",
-     "link": "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html",
+     "title": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+     "desc": "Cette série a marqué l’histoire de la télévision avec sa centaine d’épisodes produits de 1973 à 1978. Dans les années 1980, « L’homme qui tombe à pic », une autre série au succès international, lui vaut une étoile sur…",
+     "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
      "source": "Le Monde",
-     "date": "2026-12-12T05:00:21+00:00"
+     "date": "2026-12-13T14:04:16+00:00"
+    },
+    {
+     "title": "EN DIRECT, présidentielle 2027 | David Lisnard, lors de son meeting à Lyon, redit sa volonté de supprimer 450 000 postes dans la fonction publique en cinq ans",
+     "desc": "Le candidat libéral du parti Nouvelle Energie a pris la parole dimanche après-midi à Lyon devant près de 15 000 personnes. Jean-Luc Mélenchon poursuit son déplacement aux Antilles et Marine Le Pen à Mayotte, où elle a…",
+     "link": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-marine-le-pen-improvise-un-meeting-a-mayotte-tandis-que-david-lisnard-s-apprete-a-faire-son-premier-grand-discours-a-lyon_6821351_823448.html",
+     "source": "Le Monde",
+     "date": "2026-12-13T13:39:38+00:00"
+    },
+    {
+     "title": "Le pape, Léon XIV, annonce la création de sept nouveaux cardinaux, dont Laurent Ulrich, archevêque de Paris",
+     "desc": "Sept personnalités issues de divers continents rejoindront le Collège cardinalice, lors d’un consistoire qui se tiendra du 22 au 25 février 2027 au Vatican.",
+     "link": "https://www.lemonde.fr/international/article/2026/12/13/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris_6821375_3210.html",
+     "source": "Le Monde",
+     "date": "2026-12-13T11:52:06+00:00"
+    },
+    {
+     "title": "Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine",
+     "desc": "Né en Estonie en 1972, Daniel Grekin est devenu résident finlandais après la chute de l’URSS. Il combat dans les rangs de l’armée ukrainienne fin 2022 pendant deux ans. Il part ensuite au Burkina Faso, où il est arrêté.…",
+     "link": "https://www.lemonde.fr/afrique/article/2026/12/13/des-prisons-du-burkina-faso-a-celles-de-russie-l-intrigant-itineraire-d-un-combattant-finlandais-en-ukraine_6821365_3212.html",
+     "source": "Le Monde",
+     "date": "2026-12-13T09:00:19+00:00"
+    },
+    {
+     "title": "Au Vietnam, bienvenue à « VinCity », la ville où tout est construit et contrôlé par Vingroup : immeubles, écoles, hôpital, université, voitures…",
+     "desc": "Dans la banlieue de Hanoï, des complexes urbains modernes construits par la branche immobilière du Vingroup, le plus gros conglomérat privé du pays, ont été conçus pour attirer les familles aisées de la classe moyenne.…",
+     "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/13/au-vietnam-bienvenue-a-vincity-la-ville-ou-tout-est-construit-et-controle-par-vingroup-immeubles-ecoles-hopital-universite-voitures_6821302_4500055.html",
+     "source": "Le Monde",
+     "date": "2026-12-13T03:00:05+00:00"
     }
    ]
   },
@@ -96,81 +96,88 @@
    "title": "Économie",
    "items": [
     {
-     "title": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
-     "desc": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol…",
-     "link": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html",
+     "title": "Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet",
+     "desc": "Le syndicat des compagnies aériennes autonomes, qui rassemble huit transporteurs tricolores, va demander au conseil d’Etat de faire annuler l’autorisation donnée par l’Etat à ce chantier qui augmentera de façon sensible…",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/13/extension-des-aeroports-parisiens-des-compagnies-aeriennes-francaises-veulent-lancer-un-recours-contre-le-projet_6821400_3234.html",
      "source": "Le Monde",
-     "date": "2026-12-12T17:30:22+00:00"
+     "date": "2026-12-13T17:00:11+00:00"
     },
     {
-     "title": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
-     "desc": "L’économiste Jamal Bouoiyour évoque, dans une tribune au « Monde », le paradoxe qui entoure le bitcoin. Il explique que cette monnaie, qui était censée s’affranchir de toute autorité, est finalement contrainte, pour…",
-     "link": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html",
+     "title": "Le \"Made in Europe\" à l'épreuve, pour contrer la concurrence des voitures électriques chinoises",
+     "desc": "Pour contrer la concurrence chinoise, l'UE veut se doter d'un dispositif permettant de valoriser les produits made in Europe, en particulier dans le secteur automobile. Sur la table, un texte, examiné demain, qu'on…",
+     "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html#xtor=RSS-3-%5Beconomie%5D",
+     "source": "franceinfo",
+     "date": "2026-12-13T16:20:02+00:00"
+    },
+    {
+     "title": "\"En même pas dix minutes, tout a été vendu\" : les Playmobil alsaciens s'arrachent à prix d'or",
+     "desc": "Haërtzele et Seppi, accompagnés de leur cigogne, sont les toutes premières figurines régionales Playmobil aux couleurs de l’Alsace. Elles sont presque introuvables. En moins de 48 heures, 21 000 exemplaires se sont…",
+     "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/en-meme-pas-dix-minutes-tout-a-ete-vendu-les-playmobil-alsaciens-s-arrachent-a-prix-d-or_8327745.html#xtor=RSS-3-%5Beconomie%5D",
+     "source": "franceinfo",
+     "date": "2026-12-13T15:19:38+00:00"
+    },
+    {
+     "title": "En Espagne, le port de Carthagène est en passe de sauver le chimiquier « Med Emre » naufragé au large d’Ibiza",
+     "desc": "Sous l’autorité de la société nationale espagnole de sécurité maritime Sasemar, de l’air comprimé a été injecté dans les ballasts du navire vendredi 11 décembre, une semaine après son arrivée au port, préalable au…",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/13/en-espagne-le-port-de-carthagene-est-en-passe-de-sauver-le-chimiquier-med-emre-naufrage-au-large-d-ibiza_6821391_3234.html",
      "source": "Le Monde",
-     "date": "2026-12-12T17:30:13+00:00"
+     "date": "2026-12-13T15:00:03+00:00"
     },
     {
-     "title": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
-     "desc": "Le président Lula cherche à diversifier les sources de financement de son pays, alors que Washington multiplie les moyens de pression sur ses partenaires entretenant de liens avec la Chine.",
-     "link": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html",
+     "title": "Le Mont-Saint-Michel change officiellement de gouvernance",
+     "desc": "Un décret évince le Centre des monuments nationaux (CMN), qui gérait l'abbaye et les remparts, au profit de l'établissement public dédié chargé jusqu'à présent des abords du site.",
+     "link": "https://www.franceinfo.fr/culture/patrimoine/le-mont-saint-michel-change-officiellement-de-gouvernance_8327679.html#xtor=RSS-3-%5Beconomie%5D",
+     "source": "franceinfo",
+     "date": "2026-12-13T13:01:13+00:00"
+    },
+    {
+     "title": "L'Etat va accorder un prêt de quatre millions d'euros à l'entreprise Duralex",
+     "desc": "Cette somme sera accordée par Bpifrance à la société qui fabrique dans l'Hexagone les verres iconiques et qui a trouvé un nouveau repreneur en octobre.",
+     "link": "https://www.franceinfo.fr/economie/l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-l-entreprise-duralex_8327625.html#xtor=RSS-3-%5Beconomie%5D",
+     "source": "franceinfo",
+     "date": "2026-12-13T11:42:03+00:00"
+    },
+    {
+     "title": "L’Etat accorde un prêt de quatre millions d’euros à Duralex",
+     "desc": "Après le cinquième placement de la verrerie en redressement judiciaire en une vingtaine d’années, le tribunal de commerce d’Orléans a validé en octobre le projet de Cédric Meston, qui la reprend via sa holding Tomé.",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html",
      "source": "Le Monde",
-     "date": "2026-12-12T16:30:07+00:00"
+     "date": "2026-12-13T11:26:32+00:00"
     },
     {
-     "title": "Le Code du travail est-il un boulet pour les entreprises ?",
-     "desc": "David Lisnard, candidat Nouvelle Énergie à l’élection présidentielle, pointe souvent le Code du travail. Selon lui, il pèse sur les entreprises et sur l’innovation. La France est-elle vraiment la championne du monde des…",
-     "link": "https://www.franceinfo.fr/vrai-ou-fake/le-code-du-travail-est-il-un-boulet-pour-les-entreprises_8326794.html#xtor=RSS-3-%5Beconomie%5D",
+     "title": "Une association de journalistes appelle Gadi Eisenkot à autoriser la presse à accéder à la bande de Gaza",
+     "desc": "\"Laissez-nous entrer dans Gaza. Il est grand temps\", écrit l'Association de la presse étrangère au nouveau Premier ministre israélien.",
+     "link": "https://www.franceinfo.fr/monde/palestine/gaza/une-association-de-journalistes-appelle-gadi-eisenkot-a-autoriser-la-presse-a-acceder-a-gaza_8327544.html#xtor=RSS-3-%5Beconomie%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T16:19:08+00:00"
+     "date": "2026-12-13T10:51:23+00:00"
     },
     {
-     "title": "Prix de l'immobilier élevés : quels leviers pour acheter moins cher ?",
-     "desc": "Dans un contexte de ralentissement de l'activité et de hausse des taux d'intérêt, quelles sont les pistes pour réduire les coûts ?",
-     "link": "https://www.franceinfo.fr/replay-radio/info-immobilier/prix-de-l-immobilier-eleves-quels-leviers-pour-acheter-moins-cher_8303991.html#xtor=RSS-3-%5Beconomie%5D",
-     "source": "franceinfo",
-     "date": "2026-12-12T16:00:03+00:00"
-    },
-    {
-     "title": "EuroMillions : que feriez-vous avec 157 millions d'euros ?",
-     "desc": "157 millions d’euros ont été remportés, vendredi 11 décembre, par un joueur qui a validé sa grille d’EuroMillions en France. Les équipes de France Télévisions n’ont pas résisté à l’envie de bâtir des châteaux en Espagne…",
-     "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/euromillions-que-feriez-vous-avec-157-millions-d-euros_8326698.html#xtor=RSS-3-%5Beconomie%5D",
-     "source": "franceinfo",
-     "date": "2026-12-12T15:39:26+00:00"
-    },
-    {
-     "title": "Les réformes du DPE auront permis de faire sortir 1,15 million de logements de la catégorie des passoires thermiques d'ici 2027",
-     "desc": "Ces changements de législation ont surtout concerné les logements du parc locatif privé, où les appartements de petite taille et chauffés à l'électrique sont plus fréquents. Ainsi, le nombre de passoires parmi les…",
-     "link": "https://www.franceinfo.fr/economie/immobilier/reforme-du-logement/les-reformes-du-dpe-auront-permis-de-faire-sortir-1-15-million-de-logements-de-la-categorie-passoires-thermiques-d-ici-2027_8326707.html#xtor=RSS-3-%5Beconomie%5D",
-     "source": "franceinfo",
-     "date": "2026-12-12T15:16:13+00:00"
-    },
-    {
-     "title": "\"Chaque caractère est remplacé par un code aléatoire caché\" : cette nouvelle police d'écriture \"incompréhensible\" pour l'IA est-elle vraiment efficace ?",
-     "desc": "Cette nouvelle police vise à empêcher les robots d'intelligence artificielle de collecter des textes publiés sur le web sans consentement de l'auteur. Une fonctionnalité qui entend ouvrir le débat sur la protection des…",
-     "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/chaque-caractere-est-remplace-par-un-code-aleatoire-cache-cette-nouvelle-police-d-ecriture-incomprehensible-pour-l-ia-est-elle-vraiment-efficace_8324928.html#xtor=RSS-3-%5Beconomie%5D",
-     "source": "franceinfo",
-     "date": "2026-12-12T15:15:22+00:00"
-    },
-    {
-     "title": "Nouvelle passe d’armes entre la préfectorale et LFI : le préfet des Hauts-de-Seine dépose plainte contre le député Thomas Portes",
-     "desc": "Alexandre Brugère dénonce les propos tenus à son encontre par l’élu « insoumis » de Seine-Saint-Denis après sa décision d’interdire une conférence du militant antifasciste Raphaël Arnault.",
-     "link": "https://www.lemonde.fr/politique/article/2026/12/12/nouvelle-passe-d-armes-entre-la-prefectorale-et-lfi-le-prefet-des-hauts-de-seine-depose-plainte-contre-le-depute-thomas-portes_6821176_823448.html",
+     "title": "Mont-Saint-Michel : la réforme de la gouvernance de l’abbaye et des remparts formalisée par décret",
+     "desc": "Après plusieurs années de gestion bicéphale, l’abbaye et les remparts, jusqu’ici du ressort du Centre des monuments nationaux, passent sous la responsabilité de l’établissement public du Mont-Saint-Michel, qui était…",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/13/mont-saint-michel-la-reforme-de-la-gouvernance-de-l-abbaye-et-des-remparts-formalisee-par-decret_6821369_3234.html",
      "source": "Le Monde",
-     "date": "2026-12-12T14:35:29+00:00"
+     "date": "2026-12-13T10:25:00+00:00"
     },
     {
-     "title": "VIDEO. Espagne : quand les vacances des retraités, subventionnées par l'État, soutiennent le tourisme espagnol",
-     "desc": "Chaque année, des centaines de milliers de retraités espagnols profitent de séjours subventionnés grâce au programme Imserso. Lancée il y a 40 ans sur l'île de Majorque, cette initiative permet aux seniors de partir en…",
-     "link": "https://www.franceinfo.fr/replay-magazine/france-2/nous-les-europeens/video-espagne-quand-les-vacances-des-retraites-subventionnees-par-l-etat-soutiennent-le-tourisme-espagnol_8324964.html#xtor=RSS-3-%5Beconomie%5D",
+     "title": "La dynamique sondagière de David Lisnard, la campagne présidentielle en outre-mer, le budget 2027... Le \"8h30 franceinfo\" d'Othman Nasrou",
+     "desc": "Le secrétaire général des Républicains, soutien de Bruno Retailleau, était l'invité de franceinfo dimanche. Il répondait aux questions de Camille Girerd et Benjamin Recouvreur.",
+     "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/la-dynamique-sondagiere-de-david-lisnard-la-campagne-presidentielle-en-outre-mer-le-budget-2027-le-8h30-franceinfo-d-othman-nasrou_8282969.html#xtor=RSS-3-%5Beconomie%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T14:13:25+00:00"
+     "date": "2026-12-13T09:16:01+00:00"
     },
     {
-     "title": "En France, la difficile course aux petits réacteurs nucléaires",
-     "desc": "Parallèlement à de plus grands chantiers, l’exécutif mise sur des réacteurs nucléaires de moindre puissance. Principalement destinés à la production de chaleur, cinq projets se détachent, mais doivent encore surmonter…",
-     "link": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
+     "title": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+     "desc": "Dans une tribune au « Monde », l’économiste Daniel Gros appelle l’Europe à tirer des leçons géopolitiques de l’affaire de détournement vers la Chine des puces du géant américain et à profiter de sa maîtrise des machines…",
+     "link": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html",
      "source": "Le Monde",
-     "date": "2026-12-12T13:00:20+00:00"
+     "date": "2026-12-13T09:00:06+00:00"
+    },
+    {
+     "title": "Marco Fuchs, le PDG du fabricant de satellites OHB, symbole de la montée en puissance de l’Allemagne dans l’industrie spatiale",
+     "desc": "Le dirigeant de cette entreprise familiale installée à Brême, dans le nord du pays, est en train de s’imposer comme l’acteur central du rattrapage national du secteur par rapport à la France.",
+     "link": "https://www.lemonde.fr/economie/article/2026/12/13/marco-fuchs-le-pdg-du-fabricant-de-satellites-ohb-symbole-de-la-montee-en-puissance-de-l-allemagne-dans-l-industrie-spatiale_6821357_3234.html",
+     "source": "Le Monde",
+     "date": "2026-12-13T07:00:06+00:00"
     }
    ]
   },
@@ -179,81 +186,81 @@
    "title": "Monde",
    "items": [
     {
-     "title": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt",
-     "desc": "Ulrich Siegmund a pris la tête de la région allemande mardi, après avoir remporté les élections avec l'AfD en septembre.",
-     "link": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html#xtor=RSS-3-%5Bmonde%5D",
-     "source": "franceinfo",
-     "date": "2026-12-12T18:06:31+00:00"
-    },
-    {
-     "title": "En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt",
-     "desc": "Pendant sa campagne, Ulrich Siegmund, élu mardi élu à la tête du Land, a promis de multiplier les expulsions d’étrangers, d’instaurer des « patrouilles citoyennes » en plus de la police, de réduire la place du passé…",
-     "link": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html",
+     "title": "En Egypte, le procès de six journalistes accusés de terrorisme reporté, deux d’entre eux remis en liberté",
+     "desc": "Ces six journalistes composent l’ensemble de la rédaction de « Matsadaash » (« N’y crois pas » en arabe), spécialisée dans la vérification d’informations et qui remet souvent en cause les déclarations des autorités et…",
+     "link": "https://www.lemonde.fr/afrique/article/2026/12/13/en-egypte-le-proces-de-six-journalistes-accuses-de-terrorisme-reporte-deux-d-entre-eux-remis-en-liberte_6821406_3212.html",
      "source": "Le Monde",
-     "date": "2026-12-12T18:02:21+00:00"
+     "date": "2026-12-13T17:23:01+00:00"
     },
     {
-     "title": "Au Paraguay, Miguel Vázquez, le banquier détonnant de Ueno Bank, à l’origine d’un scandale politique",
-     "desc": "Federico Miguel Vázquez, 36 ans, fondateur de Ueno Bank, la banque au cœur du scandale qui a entraîné la destitution du président Santiago Peña, n’avait rien d’un banquier classique.",
-     "link": "https://www.lemonde.fr/international/article/2026/12/12/au-paraguay-miguel-vazquez-le-banquier-detonnant-de-ueno-bank-a-l-origine-d-un-scandale-politique_6821193_3210.html",
+     "title": "Gaza : quatre morts, dont une fillette de 7 ans, dans des tirs israéliens",
+     "desc": "Ces nouveaux tirs interviennent quelques jours après l’investiture du gouvernement de Gadi Eisenkot, qui a succédé à Benyamin Nétanyahou avec la promesse d’apaiser les divisions internes et de restaurer l’image…",
+     "link": "https://www.lemonde.fr/international/article/2026/12/13/gaza-quatre-morts-dont-une-fillette-de-sept-ans-dans-des-tirs-israeliens_6821404_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-12T17:47:10+00:00"
+     "date": "2026-12-13T17:06:47+00:00"
     },
     {
-     "title": "Entre le Maroc et l’Espagne, une inquiétante hostilité",
-     "desc": "Quatre mois après la venue, depuis le territoire marocain, de 72 000 migrants dans l’enclave espagnole de Ceuta, une crise s’est installée entre les deux pays, qui se regardent désormais avec méfiance.",
-     "link": "https://www.lemonde.fr/international/article/2026/12/12/entre-le-maroc-et-l-espagne-une-inquietante-hostilite_6821189_3210.html",
+     "title": "« La France devrait suspendre tout dialogue sur les expulsions vers l’Afghanistan et exhorter ses partenaires européens à faire de même »",
+     "desc": "Fereshta Abbasi, chercheuse sur l’Afghanistan à l’ONG Human Rights Watch, dénonce, dans une tribune au « Monde », le rapprochement à l’œuvre entre l’Union européenne et les talibans depuis l’été, et exhorte Paris à…",
+     "link": "https://www.lemonde.fr/idees/article/2026/12/13/la-france-devrait-suspendre-tout-dialogue-sur-les-expulsions-vers-l-afghanistan-et-exhorter-ses-partenaires-europeens-a-faire-de-meme_6821402_3232.html",
      "source": "Le Monde",
-     "date": "2026-12-12T16:47:57+00:00"
+     "date": "2026-12-13T17:00:19+00:00"
     },
     {
-     "title": "Serbie : les images des violentes explosions qui ont fait 11 morts et plus de 1 600 blessés",
-     "desc": "Ces déflagrations sont survenues dans la nuit du vendredi 11 au samedi 12 décembre dans une usine d’explosifs près de Belgrade. Les autorités n’excluent pas « la possibilité d’un sabotage ».",
-     "link": "https://www.lemonde.fr/international/video/2026/12/12/serbie-les-images-des-violentes-explosions-qui-ont-fait-11-morts-et-plus-de-1-600-blesses_6821186_3210.html",
+     "title": "A Gaza, des tirs israéliens font quatre morts, dont une enfant de 7 ans",
+     "desc": "Ces nouveaux tirs interviennent quelques jours après l'investiture du gouvernement de Gadi Eisenkot.",
+     "link": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html#xtor=RSS-3-%5Bmonde%5D",
+     "source": "franceinfo",
+     "date": "2026-12-13T16:57:43+00:00"
+    },
+    {
+     "title": "Serbie : au lendemain de l’explosion dans une usine, la population locale se mobilise",
+     "desc": "La Serbie a entamé trois jours de deuil national, ce dimanche 13 décembre, à la suite de ce drame qui a fait au moins 13 morts et près de 1 800 blessés, et pulvérisé des dizaines de maisons.",
+     "link": "https://www.lemonde.fr/international/video/2026/12/13/serbie-au-lendemain-de-l-explosion-dans-une-usine-la-population-locale-se-mobilise_6821398_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-12T16:27:17+00:00"
+     "date": "2026-12-13T16:37:27+00:00"
     },
     {
-     "title": "\"Sans école, sans travail, la jeunesse se soulève\" : en Turquie, des milliers de personnes manifestent contre la pauvreté et pour la démocratie",
-     "desc": "Ces derniers mois, le gouvernement a intensifié sa répression contre les médias et les associations LGBT, alors qu'il fait l'objet de critiques concernant l'inflation.",
-     "link": "https://www.franceinfo.fr/monde/turquie/sans-ecole-sans-travail-la-jeunesse-se-souleve-en-turquie-des-milliers-de-personnes-manifestent-contre-la-pauvrete-et-pour-la-democratie_8326821.html#xtor=RSS-3-%5Bmonde%5D",
+     "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+     "desc": "La star hollywoodienne était aussi connue pour son rôle dans la série \"L'homme qui tombe à pic\", adapté au cinéma en 2024 avec Ryan Gosling.",
+     "link": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-%5Bmonde%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T16:22:47+00:00"
+     "date": "2026-12-13T16:36:24+00:00"
     },
     {
-     "title": "Réarmement de la France, défense européenne, doctrine de la dissuasion avancée... Le bilan militaire des années Macron",
-     "desc": "À quelques mois de la fin de son quinquennat, Emmanuel Macron était à l'Ecole de guerre, à Paris, jeudi, pour exposer sa vision de la défense française pour les dix prochaines années.",
-     "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/rearmement-de-la-france-defense-europeenne-doctrine-de-la-dissuasion-avancee-le-bilan-militaire-des-annees-macron_8303958.html#xtor=RSS-3-%5Bmonde%5D",
-     "source": "franceinfo",
-     "date": "2026-12-12T16:20:02+00:00"
-    },
-    {
-     "title": "EN DIRECT, guerre en Ukraine : 27 morts à Zaporijia ; possible trêve de Noël... Les dernières informations",
-     "desc": "A Zaporijia, le bilan s’est alourdi samedi avec 27 personnes tuées, dont un enfant, après le bombardement d’un car et d’un minibus. Le service d’Etat pour les situations d’urgence fait, en outre, état de 50 blessés,…",
-     "link": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-27-morts-a-zaporijia-possible-treve-de-noel-les-dernieres-informations_6818765_3210.html",
+     "title": "EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, Volodymyr Zelensky demande aux participants de ne pas oublier qui est l’agresseur",
+     "desc": "« Pour mettre durablement fin à cette guerre, nous ne devons pas oublier qui est véritablement l’agresseur », écrit le président ukrainien sur les réseaux sociaux, à la veille du sommet du G20, auquel Vladimir Poutine…",
+     "link": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-a-la-veille-du-sommet-du-g20-a-miami-volodymyr-zelensky-demande-aux-participants-de-ne-pas-oublier-qui-est-l-agresseur_6821338_3210.html",
      "source": "Le Monde",
-     "date": "2026-12-12T15:15:41+00:00"
+     "date": "2026-12-13T16:20:57+00:00"
     },
     {
-     "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
-     "desc": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
-     "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-%5Bmonde%5D",
+     "title": "Le \"Made in Europe\" à l'épreuve, pour contrer la concurrence des voitures électriques chinoises",
+     "desc": "Pour contrer la concurrence chinoise, l'UE veut se doter d'un dispositif permettant de valoriser les produits made in Europe, en particulier dans le secteur automobile. Sur la table, un texte, examiné demain, qu'on…",
+     "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html#xtor=RSS-3-%5Bmonde%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T14:45:19+00:00"
+     "date": "2026-12-13T16:20:02+00:00"
     },
     {
-     "title": "Maisons éventrées, secours et hôpitaux débordés, élan de solidarité internationale... La Serbie sous le choc après l'explosion près de Belgrade",
-     "desc": "Au moins onze personnes sont mortes et plus de 1 600 ont été blessées après la violente déflagration survenue dans la nuit de vendredi à samedi dans une localité près de Belgrade, selon un nouveau bilan provisoire des…",
-     "link": "https://www.franceinfo.fr/monde/europe/maisons-eventrees-secours-et-hopitaux-debordes-elan-de-solidarite-internationale-la-serbie-sous-le-choc-apres-l-explosion-pres-de-belgrade_8326695.html#xtor=RSS-3-%5Bmonde%5D",
+     "title": "Un Français arrêté en Colombie, soupçonné de coordonner des expéditions de cocaïne vers la Martinique et l'Europe",
+     "desc": "Bamady Diaby a été arrêté au lendemain de l'émission par Interpol d'une notice rouge à son encontre, a annoncé le président colombien.",
+     "link": "https://www.franceinfo.fr/sante/drogue-addictions/cocaine/un-francais-arrete-en-colombie-soupconne-de-coordonner-des-expeditions-de-cocaine-vers-la-martinique-et-l-europe_8327850.html#xtor=RSS-3-%5Bmonde%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T14:16:14+00:00"
+     "date": "2026-12-13T16:08:34+00:00"
     },
     {
-     "title": "VIDEO. Espagne : quand les vacances des retraités, subventionnées par l'État, soutiennent le tourisme espagnol",
-     "desc": "Chaque année, des centaines de milliers de retraités espagnols profitent de séjours subventionnés grâce au programme Imserso. Lancée il y a 40 ans sur l'île de Majorque, cette initiative permet aux seniors de partir en…",
-     "link": "https://www.franceinfo.fr/replay-magazine/france-2/nous-les-europeens/video-espagne-quand-les-vacances-des-retraites-subventionnees-par-l-etat-soutiennent-le-tourisme-espagnol_8324964.html#xtor=RSS-3-%5Bmonde%5D",
+     "title": "La nuit des Faugni : à la découverte du feu sacré des Abruzzes",
+     "desc": "Le journal de 13 Heures de France 2 vous emmène en Italie, dans les Abruzzes, pour découvrir une tradition : la fête du feu sacré. Chaque année, au milieu de la nuit, dans les rues d’Atri s’élance une longue procession…",
+     "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-nuit-des-faugni-a-la-decouverte-du-feu-sacre-des-abruzzes_8327775.html#xtor=RSS-3-%5Bmonde%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T14:13:25+00:00"
+     "date": "2026-12-13T15:46:43+00:00"
+    },
+    {
+     "title": "Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris",
+     "desc": "La composition du Collège des cardinaux est suivie avec attention car elle constitue l'un des principaux leviers d'influence d'un pontificat et offre des indications sur les équilibres futurs de l'Église catholique et…",
+     "link": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html#xtor=RSS-3-%5Bmonde%5D",
+     "source": "franceinfo",
+     "date": "2026-12-13T15:17:24+00:00"
     }
    ]
   },
@@ -262,46 +269,46 @@
    "title": "Sport",
    "items": [
     {
-     "title": "VIDEO. Montpellier manque le hold-up en Champions Cup, Toulouse seul club français vainqueur samedi",
-     "desc": "Un sur trois pour les clubs français samedi en Champions Cup, avec les revers de Montpellier et de Clermont et le succès du Stade Toulousain en Afrique du Sud.",
-     "link": "https://www.franceinfo.fr/sports/rugby/champions-cup/video-montpellier-manque-le-hold-up-en-champions-cup-toulouse-seul-club-francais-vainqueur-samedi_8326833.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Emilien Claude troisième de la mass start du Grand Bornand en Coupe du monde de biathlon après un final serré",
+     "desc": "Le Français a résisté dans le dernier tour pour aller chercher le podium devant le public français, dimanche après-midi.",
+     "link": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/emilien-claude-troisieme-de-la-mass-start-du-grand-bornand-en-coupe-du-monde-de-biathlon-apres-un-final-serre_8327733.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T17:25:56+00:00"
+     "date": "2026-12-13T14:25:00+00:00"
     },
     {
-     "title": "Sanctionné de deux cartons jaunes contre Dunkerque en Ligue 2, le joueur de Laval Sidi Bane n'a pas été expulsé",
-     "desc": "Le défenseur lavallois avait pourtant bien été sanctionné à deux reprises par l'arbitre, mais ce dernier a oublié de lui montrer le carton rouge vendredi.",
-     "link": "https://www.franceinfo.fr/sports/foot/ligue-2/sanctionne-de-deux-cartons-jaunes-contre-dunkerque-en-ligue-2-le-joueur-de-laval-sidi-bane-n-a-pas-ete-expulse_8326779.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Double podium français surprise sur le slalom de Val d'Isère en Coupe du monde de ski alpin avec la 2e place d'Antoine Azzolin et la 3e place de Victor Muffat-Jeandet",
+     "desc": "Les Français ont signé deux deuxièmes manches monstrueuses pour se hisser sur la boîte, dimanche, dans la station française.",
+     "link": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/double-podium-francais-sur-le-slalom-de-val-d-isere-en-coupe-du-monde-de-ski-alpin-avec-la-2e-place-d-antoine-azzolin-et-la-3e-place-de-victor-muffat-jeandet_8327694.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T15:15:18+00:00"
+     "date": "2026-12-13T12:59:44+00:00"
     },
     {
-     "title": "Eric Perrot déclassé du podium et quatrième de la poursuite au Grand Bornand en Coupe du monde de biathlon",
-     "desc": "Le Français s'était employé en fin de course pour aller chercher son quatrième podium cette saison, devant les supporters tricolores, avant d'être sanctionné par l'IBU.",
-     "link": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/eric-perrot-troisieme-de-la-poursuite-au-grand-bornand-en-coupe-du-monde-de-biathlon_8326713.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Lou Jeanmonnot remporte la mass start du Grand Bornand en Coupe du monde de biathlon, sa première victoire de la saison",
+     "desc": "La Française, tenante du gros globe de cristal, a dominé la première mass start de la saison, dimanche.",
+     "link": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/lou-jeanmonnot-remporte-la-mass-start-du-grand-bornand-en-coupe-du-monde-de-biathlon-sa-premiere-victoire-de-la-saison_8327502.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T14:23:48+00:00"
+     "date": "2026-12-13T11:50:44+00:00"
     },
     {
-     "title": "Océane Michelon troisième de la poursuite au Grand Bornand, premier podium tricolore de l'étape à domicile en Coupe du monde de biathlon",
-     "desc": "La Française a signé un 20/20 parfait au tir pour se hisser sur le podium, samedi, au Grand Bornand.",
-     "link": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/oceane-michelon-troisieme-de-la-poursuite-au-grand-bornand-premier-podium-tricolore-de-l-etape-a-domicile-en-coupe-du-monde_8326542.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "L'Ouzbek Javokhir Sindarov sacré nouveau champion du monde des échecs à 21 ans",
+     "desc": "La finale l'opposant à l'Indien Gukesh Dommaraju s'est étalée sur trois semaines et 14 parties. Elle a été la partie d'échecs la plus regardée de tous les temps, totalisant plus de 83 millions de vues en ligne.",
+     "link": "https://www.franceinfo.fr/jeux/l-ouzbek-javokhir-sindarov-sacre-nouveau-champion-du-monde-des-echecs-a-21-ans_8327598.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T11:51:54+00:00"
+     "date": "2026-12-13T11:39:17+00:00"
     },
     {
-     "title": "Anthony Joshua bat Tyson Fury aux points par décision majoritaire et remporte la ceinture WBA des poids lourds",
-     "desc": "Anthony Joshua est sorti vainqueur de \"la Bataille d'Angleterre\", dans la nuit de vendredi à samedi, à Cardiff.",
-     "link": "https://www.franceinfo.fr/sports/boxe/anthony-joshua-bat-tyson-fury-aux-points-par-decision-majoritaire-et-remporte-la-ceinture-wba-des-poids-lourds_8326374.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "France Télévisions diffusera \"en intégralité et en exclusivité\" l'ensemble des rencontres des Tournois des six nations 2027 masculin et féminin",
+     "desc": "Le Tournoi des six nations masculin démarrera le 5 février avec un choc entre l'Irlande et l'Angleterre.",
+     "link": "https://www.franceinfo.fr/sports/rugby/six-nations/france-televisions-diffusera-en-integralite-et-en-exclusivite-l-ensemble-des-rencontres-des-tournois-des-six-nations-2027-masculin-et-feminin_8327595.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T08:18:52+00:00"
+     "date": "2026-12-13T11:11:50+00:00"
     },
     {
-     "title": "Les San Antonio Spurs, emmenés par Victor Wembanyama, échouent de nouveau en finale de la NBA Cup, face aux Boston Celtics",
-     "desc": "\"C'était comme si on jouait à tour de rôle, surtout en première mi-temps (...). En toute honnêteté, on s'est un peu éloignés de notre niveau habituel\", a déclaré le pivot tricolore après le match.",
-     "link": "https://www.franceinfo.fr/sports/basket/nba/les-san-antonio-spurs-emmenes-par-victor-wembanyama-echouent-de-nouveau-en-finale-de-la-nba-cup-face-aux-boston-celtics_8326335.html#xtor=RSS-3-%5Bsports%5D",
+     "title": "Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle",
+     "desc": "La patronne des Ecologistes Marine Tondelier était favorable à l'approbation de l'accord de coalition conclu le 30 novembre avec La France insoumise.",
+     "link": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html#xtor=RSS-3-%5Bsports%5D",
      "source": "franceinfo",
-     "date": "2026-12-12T06:48:23+00:00"
+     "date": "2026-12-13T09:57:00+00:00"
     }
    ]
   }
