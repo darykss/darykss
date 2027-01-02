@@ -1,9 +1,8 @@
 /**
- * Life OS — passerelle Google Agenda (lecture seule).
+ * Life OS — passerelle Google Agenda.
  *
  * Ce script tourne sur ton compte Google, gratuitement. Il renvoie à l'app
  * la liste de tes événements (titre, horaires, couleur) au format JSON.
- * Il ne modifie jamais ton agenda.
  *
  * Installation : voir le README du projet, étape « Google Agenda ».
  */
@@ -11,7 +10,13 @@
 var JOURS_PASSES = 60;   // historique consultable dans l'app
 var JOURS_A_VENIR = 180; // horizon des échéances
 
-function doGet() {
+function doGet(e) {
+  // …/exec?rappel=3 : texte des échéances rouges des 3 prochains jours, pour une notification (app Raccourcis).
+  if (e && e.parameter && e.parameter.rappel) {
+    var texte;
+    try { texte = lireRappels(parseInt(e.parameter.rappel, 10)); } catch (err) { texte = 'Rappels indisponibles : ' + err; }
+    return ContentService.createTextOutput(texte).setMimeType(ContentService.MimeType.TEXT);
+  }
   var out;
   try {
     out = { generatedAt: new Date().toISOString(), events: lireEvenements() };
@@ -29,27 +34,69 @@ function lireEvenements() {
 
   CalendarApp.getAllCalendars().forEach(function (cal) {
     if (cal.isHidden() || !cal.isSelected()) return; // seulement les agendas cochés dans Google Agenda
-    var tz = cal.getTimeZone();
-    var calColor = cal.getColor();
-    var calName = cal.getName();
-
-    cal.getEvents(debut, fin).forEach(function (ev) {
-      var allDay = ev.isAllDayEvent();
-      events.push({
-        id: ev.getId(),
-        title: ev.getTitle() || '(Sans titre)',
-        allDay: allDay,
-        // Journée entière : dates « AAAA-MM-JJ » (fin exclusive). Sinon : horodatage ISO.
-        start: allDay ? Utilities.formatDate(ev.getAllDayStartDate(), tz, 'yyyy-MM-dd') : ev.getStartTime().toISOString(),
-        end: allDay ? Utilities.formatDate(ev.getAllDayEndDate(), tz, 'yyyy-MM-dd') : ev.getEndTime().toISOString(),
-        color: ev.getColor() || '',   // « 11 » = rouge (Tomate)
-        calColor: calColor,
-        calendar: calName,
-        location: ev.getLocation() || ''
-      });
-    });
+    var info = decrireAgenda(cal);
+    cal.getEvents(debut, fin).forEach(function (ev) { events.push(decrire(ev, info)); });
   });
   return events;
+}
+
+function decrireAgenda(cal) {
+  return { id: cal.getId(), tz: cal.getTimeZone(), color: cal.getColor(), name: cal.getName() };
+}
+
+/** Un événement tel que l'app le lit. */
+function decrire(ev, info) {
+  var allDay = ev.isAllDayEvent();
+  return {
+    id: ev.getId(),
+    title: ev.getTitle() || '(Sans titre)',
+    allDay: allDay,
+    // Journée entière : dates « AAAA-MM-JJ » (fin exclusive). Sinon : horodatage ISO.
+    start: allDay ? Utilities.formatDate(ev.getAllDayStartDate(), info.tz, 'yyyy-MM-dd') : ev.getStartTime().toISOString(),
+    end: allDay ? Utilities.formatDate(ev.getAllDayEndDate(), info.tz, 'yyyy-MM-dd') : ev.getEndTime().toISOString(),
+    color: ev.getColor() || '',   // « 11 » = rouge (Tomate)
+    calColor: info.color,
+    calendar: info.name,
+    location: ev.getLocation() || '',
+    description: (ev.getDescription() || '').slice(0, 3000)
+  };
+}
+
+/** Rouge = couleur d'événement « Tomate » (11), ou événement sans couleur propre dans un agenda rouge. */
+function estRouge(ev, calColor) {
+  var c = ev.getColor();
+  if (c) return String(c) === '11';
+  var m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(calColor || '');
+  return !!m && parseInt(m[1], 16) >= 195 && parseInt(m[2], 16) < 95 && parseInt(m[3], 16) < 95;
+}
+
+/** Échéances rouges d'aujourd'hui et des `jours` jours suivants, une par ligne. Chaîne vide s'il n'y en a pas. */
+function lireRappels(jours) {
+  jours = Math.max(0, Math.min(30, isNaN(jours) ? 3 : jours));
+  var tz = Session.getScriptTimeZone();
+  var now = new Date();
+  var debut = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var fin = new Date(now.getFullYear(), now.getMonth(), now.getDate() + jours + 1);
+  var jour0 = Utilities.formatDate(debut, tz, 'yyyy-MM-dd');
+  var liste = [];
+  CalendarApp.getAllCalendars().forEach(function (cal) {
+    if (cal.isHidden() || !cal.isSelected()) return;
+    var calColor = cal.getColor();
+    cal.getEvents(debut, fin).forEach(function (ev) {
+      if (!estRouge(ev, calColor)) return;
+      var allDay = ev.isAllDayEvent();
+      var d = allDay ? ev.getAllDayStartDate() : ev.getStartTime();
+      var jour = Utilities.formatDate(d, allDay ? cal.getTimeZone() : tz, 'yyyy-MM-dd');
+      if (jour < jour0) jour = jour0; // événement sur plusieurs jours déjà commencé
+      liste.push({ jour: jour, heure: allDay ? '' : Utilities.formatDate(d, tz, 'HH:mm'), titre: ev.getTitle() || '(Sans titre)' });
+    });
+  });
+  liste.sort(function (a, b) { return (a.jour + a.heure).localeCompare(b.jour + b.heure); });
+  return liste.map(function (x) {
+    var n = Math.round((new Date(x.jour) - new Date(jour0)) / 864e5);
+    var quand = n === 0 ? "Aujourd'hui" : n === 1 ? 'Demain' : 'J-' + n;
+    return '🔴 ' + quand + (x.heure ? ' ' + x.heure : '') + ' · ' + x.titre;
+  }).join('\n');
 }
 
 /** À lancer une fois depuis l'éditeur (bouton ▶ Exécuter) pour accorder l'accès à l'agenda. */

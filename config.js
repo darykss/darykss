@@ -5,7 +5,7 @@ var APP = {
   name: 'Darykss',
   key: 'darykss.v1',             // clé de stockage sur l'appareil
   repo: 'darykss/darykss',       // dépôt GitHub qui publie news.json chaque matin
-  tabs: ['home', 'work', 'habits', 'seances', 'li', 'news', 'fin'],
+  tabs: ['home', 'dl', 'work', 'habits', 'li', 'news', 'fin'],
   onboarding: true,              // écran de bienvenue au premier lancement
   sector: 'all',                 // secteur LinkedIn par défaut
   pitch: '',
